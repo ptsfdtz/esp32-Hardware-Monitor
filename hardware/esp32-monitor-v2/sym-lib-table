@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "Monitor")(type "KiCad")(uri "${KIPRJMOD}/Monitor.kicad_sym")(options "")(descr "ESP32 monitor project library")))

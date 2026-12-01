@@ -1,0 +1,1105 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_sch")
+		(date "2026-11-30T17:18:50")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "USB-C magnetic dock")
+				(company)
+				(rev "A")
+				(date)
+				(source "esp32-monitor-dock.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF")
+			(footprint "Dock:C_0805_2012Metric")
+			(fields
+				(field
+					(name "Footprint") "Dock:C_0805_2012Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "Capacitor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7112a50f-e839-5042-be50-cf431901993a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(footprint "Dock:C_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Dock:C_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "Capacitor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8549e0bd-baa2-55e1-a4cf-013c3dea5bb3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "USBLC6-2SC6")
+			(footprint "Dock:SOT-23-6")
+			(fields
+				(field
+					(name "Footprint") "Dock:SOT-23-6")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "USBLC6_2SC6")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ead9e0db-407c-5c55-bbd7-e4f0779fb23b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "LTST-C190KFKT")
+			(footprint "Dock:LED_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Dock:LED_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "LED")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f4a48ca6-d196-55c4-b4a8-11b78a1d05b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "USB4105-GF-A")
+			(footprint "Dock:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Dock:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "USB4105")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0b051c9e-9c8e-5eef-89bd-57797e6e8f75")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A1")
+						)
+						(pin
+							(num "A4")
+						)
+						(pin
+							(num "A5")
+						)
+						(pin
+							(num "A6")
+						)
+						(pin
+							(num "A7")
+						)
+						(pin
+							(num "A8")
+						)
+						(pin
+							(num "A9")
+						)
+						(pin
+							(num "A12")
+						)
+						(pin
+							(num "B1")
+						)
+						(pin
+							(num "B4")
+						)
+						(pin
+							(num "B5")
+						)
+						(pin
+							(num "B6")
+						)
+						(pin
+							(num "B7")
+						)
+						(pin
+							(num "B8")
+						)
+						(pin
+							(num "B9")
+						)
+						(pin
+							(num "B12")
+						)
+						(pin
+							(num "SH")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "PR5L2820 4P spring")
+			(footprint "Dock:MagPogo_4P_P2.54_DIP")
+			(fields
+				(field
+					(name "Footprint") "Dock:MagPogo_4P_P2.54_DIP")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "Magnetic_Spring_4P")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "94e0b16b-3a7a-5bf8-b52d-18be7987f7e5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "5.1k")
+			(footprint "Dock:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Dock:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "Resistor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2320f794-af66-5a7a-97cb-2b03ba0c0795")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1k")
+			(footprint "Dock:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Dock:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "Resistor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "38d4f80f-1968-5902-8544-af208c79d571")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "2.2k")
+			(footprint "Dock:R_0603_1608Metric")
+			(fields
+				(field
+					(name "Footprint") "Dock:R_0603_1608Metric")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Dock")
+				(part "Resistor")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "esp32-monitor-dock")
+			)
+			(property
+				(name "Sheetfile")
+				(value "esp32-monitor-dock.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6628a068-3165-5996-949a-1d5f872fadb5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Dock")
+			(part "Capacitor")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "Capacitor")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Dock")
+			(part "LED")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Dock")
+			(part "Magnetic_Spring_4P")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Magnetic_Spring_4P")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "D-")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "D+")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "VBUS")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Dock")
+			(part "Resistor")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "Resistor")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Dock")
+			(part "USB4105")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "USB4105")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "A1")
+					(name "A1_G")
+					(type "power_out")
+				)
+				(pin
+					(num "A4")
+					(name "A4_VBUS")
+					(type "power_out")
+				)
+				(pin
+					(num "A5")
+					(name "A5_CC1")
+					(type "passive")
+				)
+				(pin
+					(num "A6")
+					(name "A6_USB_D+")
+					(type "passive")
+				)
+				(pin
+					(num "A7")
+					(name "A7_USB_D-")
+					(type "passive")
+				)
+				(pin
+					(num "A8")
+					(name "A8_SBU")
+					(type "passive")
+				)
+				(pin
+					(num "A9")
+					(name "A9_VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "A12")
+					(name "A12_G")
+					(type "passive")
+				)
+				(pin
+					(num "B1")
+					(name "B1_G")
+					(type "passive")
+				)
+				(pin
+					(num "B4")
+					(name "B4_VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B5")
+					(name "B5_CC2")
+					(type "passive")
+				)
+				(pin
+					(num "B6")
+					(name "B6_USB_D+")
+					(type "passive")
+				)
+				(pin
+					(num "B7")
+					(name "B7_USB_D-")
+					(type "passive")
+				)
+				(pin
+					(num "B8")
+					(name "B8_SBU")
+					(type "passive")
+				)
+				(pin
+					(num "B9")
+					(name "B9_VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "B12")
+					(name "B12_G")
+					(type "passive")
+				)
+				(pin
+					(num "SH")
+					(name "SH_G")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Dock")
+			(part "USBLC6_2SC6")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "USBLC6_2SC6")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "IO1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "IO2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "IO2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VBUS")
+					(type "power_in")
+				)
+				(pin
+					(num "6")
+					(name "IO1")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Dock")
+			(uri "${KIPRJMOD}/Dock.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A5")
+				(pinfunction "A5_CC1_A5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B5")
+				(pinfunction "B5_CC2_B5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A1")
+				(pinfunction "A1_G_A1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "J1")
+				(pin "A12")
+				(pinfunction "A12_G_A12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B1")
+				(pinfunction "B1_G_B1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B12")
+				(pinfunction "B12_G_B12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "SH")
+				(pinfunction "SH_G_SH")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/LED_A")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/USB_D+")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "IO2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "IO2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A6")
+				(pinfunction "A6_USB_D+_A6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B6")
+				(pinfunction "B6_USB_D+_B6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "D+_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/USB_D-")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "IO1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "6")
+				(pinfunction "IO1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "A7")
+				(pinfunction "A7_USB_D-_A7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B7")
+				(pinfunction "B7_USB_D-_B7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "D-_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/VBUS")
+			(class "Power,Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "A4")
+				(pinfunction "A4_VBUS_A4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "J1")
+				(pin "A9")
+				(pinfunction "A9_VBUS_A9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B4")
+				(pinfunction "B4_VBUS_B4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "B9")
+				(pinfunction "B9_VBUS_B9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "VBUS_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "unconnected-(J1-A8_SBU-PadA8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "A8")
+				(pinfunction "A8_SBU_A8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "9")
+			(name "unconnected-(J1-B8_SBU-PadB8)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "B8")
+				(pinfunction "B8_SBU_B8")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

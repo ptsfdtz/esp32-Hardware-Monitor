@@ -1,0 +1,10 @@
+﻿Reference,Value,Footprint,Qty,Specification
+J1,USB4105-GF-A,Dock:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,GCT; USB 2.0 16-contact right-angle receptacle
+J2,SAMZO PR5L2820 配套 4PIN 公头弹簧针,Dock:MagPogo_4P_P2.54_DIP,1,"PR5L2820-NP-C-F 的配套公头（如 PR5L2820-M）；21.20 × 6.86 mm 包络，PTH 间距 2.54 mm，钻孔/焊盘 Ø0.85/1.30 mm。J2.1–4 对 J5.4–1，同端 N/S 相吸，按箭头对齐凸台。工作高度和压缩量以所订公头为准。"
+D1,USBLC6-2SC6,Dock:SOT-23-6,1,"STMicroelectronics, SOT23-6"
+D2,LTST-C190KFKT,Dock:LED_0603_1608Metric,1,Lite-On amber; pad 1 cathode
+R1,5.1k,Dock:R_0603_1608Metric,1,"1%, 0.1 W"
+R2,5.1k,Dock:R_0603_1608Metric,1,"1%, 0.1 W"
+R3,2.2k,Dock:R_0603_1608Metric,1,"1%, 0.1 W"
+C1,10uF,Dock:C_0805_2012Metric,1,"X5R/X7R, 10 V minimum"
+C2,100nF,Dock:C_0603_1608Metric,1,"X7R, 16 V minimum"

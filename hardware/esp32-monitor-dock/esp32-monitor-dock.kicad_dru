@@ -1,0 +1,6 @@
+(version 1)
+# GCT's nominal peg-to-land spacing is 0.194 mm. Keep the normal board
+# clearance everywhere else; the local 0.18 mm minimum is for these pegs.
+(rule "USB4105 molded alignment peg to its own contact lands"
+ (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+ (constraint hole_clearance (min 0.18mm)))

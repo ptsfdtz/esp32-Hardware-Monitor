@@ -1,0 +1,18 @@
+{
+  "board": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pcb",
+  "name": "esp32-monitor-v2",
+  "work_dir": "c:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\out\\esp32-monitor-v2-jlceda",
+  "finished": false,
+  "note": "",
+  "steps": [
+    {
+      "step": "convert",
+      "title": "① 生成 .eprj3",
+      "ok": true,
+      "status": "done",
+      "drc_passed": null,
+      "publishable": null,
+      "uuid": null
+    }
+  ]
+}

@@ -1,171 +1,123 @@
-﻿# ESP32 Hardware Monitor
+﻿# ESP32 Hardware Monitor V2（自制 PCB 版）
 
-电脑端后台程序会采集 Windows 的 CPU / GPU / RAM 使用率，通过 USB 串口发送给 ESP32-C3，由 OLED 显示硬件状态。
+> 本分支为全新自制 PCB 硬件改版方案，跳出原 `ESP32-C3 + PCA9848A + 3×OLED` 架构，采用 **单块 2.16 寸 480×480 AMOLED 彩屏**，整合 **电源电池管理、6 轴陀螺仪、温湿度传感、数字麦克风、数字功放扬声器、3 个可编程按键、硬件 RTC、环境光、ToF 接近感应、状态/充电指示灯与背面磁吸座**，PCB 外形为 **`44.00 × 45.00 mm`（四角 `R7.95 mm` 大圆角）**，四边与圆角完全收进屏幕盖板轮廓之内，正面仅保留屏座与不需对外接触的内部低矮器件，所有对外传感器全部移至背面。
 
-后台程序还会尝试通过 LibreHardwareMonitor 读取 CPU / GPU 温度，并发送到第二、第三块 OLED。GPU 温度会适配 Intel / AMD / NVIDIA 主流显卡：有独显时优先显示独显温度，没有独显时使用核显温度；如果当前驱动或硬件没有暴露温度传感器，则发送 `NA`。
+---
 
-## 串口协议
+## 一、 核心硬件选型
 
-电脑端每秒发送一行文本，波特率 `115200`：
+| 模块 | 选型型号 | 接口 / 封装 | 说明 |
+| :--- | :--- | :--- | :--- |
+| **主控 MCU** | **ESP32-S3-WROOM-1 (N16R8)** | 18.0×25.5×3.1 mm | 16MB Flash + 8MB Octal PSRAM；原生 USB 直连；内置 Wi-Fi / BLE；双路独立 I2S |
+| **显示屏 + 触摸** | **H0216F002AMT003A V2** | 2.16" 480×480 AMOLED<br>QSPI + I2C 触摸 | 驱动 IC `CO5300`，触摸 IC `CST9220`，带 0.95mm 钢化玻璃盖板；外形 `44.09×45.39 mm`；31P 主排线座子 `OK-F302-31115`（`OK-F401-06125` 为屏侧 6 芯触摸座） |
+| **电源与电池管理** | **AXP2101** | I2C (`0x34`) / QFN-40 | 充放电管理 + 电源路径管理 + 电量计 + 多路 DC-DC / LDO；背面内置 `PWRON` 按键兼顾开关机与唤醒 |
+| **6 轴陀螺仪** | **QMI8658A** | I2C (`0x6B`) / LGA-14 | 横竖屏自动旋转、抬起/敲击唤醒与切页 |
+| **温湿度传感器** | **SHT40-AD1B** | I2C (`0x44`) / DFN-4 | 位于背面（`B.Cu`）左下圆角内侧 `(107.95, 141.25)` 并铣 U 型热隔离槽 |
+| **数字麦克风** | **ICS-43434** | I2S0 / LGA | 全向数字 I2S 硅麦，底部开 Ø0.9 mm NPTH 声孔 |
+| **数字功放 + 喇叭** | **MAX98357A** + 1511 腔体喇叭 | I2S1 / TQFN-16 | 3W 免滤波 D 类 I2S 功放，直连 `VSYS` 供电，焊盘 `J4` 外接喇叭 |
+| **触摸电平转换** | **TXS0104E** | 4 通道双向电平转换 | 保留在正面（`F.Cu`），将 `CST9220` 的 1.8V 信号转换为 3.3V |
+| **可编程与调试按键** | 3 × `B3U-3000P`（左侧）<br>3 × `B3U-1000P`（背面） | `GPIO48/1/2`（可编程）<br>`GPIO0`/`EN`/`PWRON`（调试/电源） | 正视左侧正中心为 3 颗独立侧按可编程按键；背面内置板载 `BOOT`、`RST` 与 `PWRON` 按键 |
+| **USB 接口与磁吸底座** | 16Pin Type-C (`J2`) + **USBLC6-2SC6**<br>4P 直插磁吸座 (`J5`) + 2×**B5819W** | USB D+/D- | Type-C 位于正视右侧正中心（`Y=122.50`）；背面下方正中心 `(122.00, 141.15)` 为 `PR5L2820-NP-C-F` 磁吸座（双路肖特基二极管防倒灌） |
+| **指示灯** | `LTST-C190KFKT` (`D3`)<br>`WS2812B-2020-V6` (`D4`) | `AXP2101 CHGLED`<br>`GPIO42` | 硬件充电指示灯（接 `VSYS` 经 2.2kΩ 限流）；背面可编程 RGB 状态灯（经 330Ω 驱动） |
+| **硬件 RTC** | **PCF8563BS** (`U8`) + 32.768 kHz 晶振 | I2C (`0x51`) / DFN-10 | 保留在正面（`F.Cu`），`VSYS` 供电持续走时，预留 `CLKOUT` 测试点 `TP1` |
+| **环境光传感器** | **VEML6030** (`U9`) | I2C (`0x10`) / 2×2×0.87 mm | 位于背面（`B.Cu`）右上区域 `(136.75, 108.75)` 朝后采光，避让 `R7.95` 圆角 |
+| **ToF 接近传感器** | **VL53L0X** (`U10`) | I2C (`0x29`) + `GPIO3` | 位于背面（`B.Cu`）右上区域 `(139.95, 107.75)` 朝后测距，`XSHUT` 接 `GPIO3` |
+| **阻容封装** | `0603` / `0805` | — | 全部电阻与小容量电容采用 `0603`，`10µF`/`22µF` 电源电容采用 `0805` |
 
-```text
-CPU=35;GPU=42;RAM=68;CPU_TEMP=56;GPU_TEMP=61
-```
+---
 
-温度不可用时会发送 `NA`，例如 `CPU_TEMP=NA;GPU_TEMP=NA`。
+## 二、 ESP32-S3-WROOM-1 (N16R8) 引脚分配表
 
-ESP32 固件位于 `hardwareMonitor/hardwareMonitor.ino`。
+> 已避开 N16R8 内部 Octal PSRAM 占用的 `GPIO35/36/37` 以及敏感启动脚 `GPIO45/46`。
 
-## OLED 接线
+| 模块 | 信号名 | ESP32-S3 GPIO | 方向 / 说明 |
+| :--- | :--- | :--- | :--- |
+| **USB Type-C** | `USB_D-` / `USB_D+` | `GPIO19` / `GPIO20` | 原生 USB（烧录 + 串口数据直连） |
+| **QSPI 屏幕**<br>*(CO5300)* | `LCD_CS` (`CSX`) | `GPIO10` | 片选 |
+| | `LCD_SCK` (`WRX SCL`) | `GPIO12` | 时钟 |
+| | `LCD_D0` (`SDI RDX`) | `GPIO11` | 数据 0 |
+| | `LCD_D1` (`DCX`) | `GPIO13` | 数据 1 |
+| | `LCD_D2` (`D(0)`) | `GPIO14` | 数据 2 |
+| | `LCD_D3` (`D(1)`) | `GPIO9` | 数据 3 |
+| | `LCD_RST` (`RESET`) | `GPIO21` | 复位（低有效） |
+| | `LCD_TE` (`TE`) | `GPIO47` | 帧同步撕裂信号输入 |
+| **共用 I2C 总线**<br>*(3.3V, 4.7kΩ 上拉)* | `I2C_SDA` | `GPIO8` | 挂载：`AXP2101`(`0x34`)、`QMI8658A`(`0x6B`)、`SHT40`(`0x44`)、`PCF8563BS`(`0x51`)、`VEML6030`(`0x10`)、`VL53L0X`(`0x29`)、经 `TXS0104E` 转换后的 `CST9220` |
+| | `I2C_SCL` | `GPIO7` | |
+| **新增外设控制** | `TOF_XSHUT` (`VL53L0X`) | `GPIO3` | 10kΩ 上拉至 3.3V，支持软件休眠/复位 |
+| | `RGB_DIN` (`WS2812B`) | `GPIO42` | 经 330Ω 电阻接入可编程 RGB 状态灯 |
+| **触摸控制**<br>*(经 TXS0104E 转 1.8V)* | `TP_RST` | `GPIO5` | 经 `TXS0104E` 接屏 `TP_RST` |
+| | `TP_INT` | `GPIO6` | 经 `TXS0104E` 接屏 `TP_INT` |
+| **I2S0 麦克风**<br>*(ICS-43434)* | `MIC_SCK` (BCLK) | `GPIO4` | 位时钟 |
+| | `MIC_WS` (LRCLK) | `GPIO15` | 左右声道时钟 |
+| | `MIC_SD` (DOUT) | `GPIO16` | 数据输入（`L/R` 接地选左声道） |
+| **I2S1 功放**<br>*(MAX98357A)* | `SPK_BCLK` | `GPIO17` | 位时钟 |
+| | `SPK_LRC` | `GPIO18` | 帧时钟 |
+| | `SPK_DIN` | `GPIO38` | 音频数据输出 |
+| | `SPK_SD` (`SD_MODE`) | `GPIO39` | 高电平使能、低电平静音关断省电 |
+| **中断唤醒** | `IMU_INT` (`QMI8658A`) | `GPIO40` | 抬起 / 敲击中断 |
+| | `PMU_IRQ` (`AXP2101`) | `GPIO41` | 电源按键短按 / 低电量中断 |
+| **3 个可编程按键**<br>*(正视左侧正中心，低电平有效)* | `BTN1` (`SW1`) | `GPIO48` | 10kΩ 上拉至 3.3V + 100nF 消抖电容 |
+| | `BTN2` (`SW2`) | `GPIO1` | 10kΩ 上拉至 3.3V + 100nF 消抖电容 |
+| | `BTN3` (`SW3`) | `GPIO2` | 10kΩ 上拉至 3.3V + 100nF 消抖电容 |
+| **板载调试按键**<br>*(背面内部)* | `BOOT` (`SW6`) | `GPIO0` | 独立下载按键，10kΩ 上拉至 3.3V |
+| | `RST` (`SW4`) | `EN` (`CHIP_PU`) | 独立复位按键，10kΩ 上拉 + 1µF 延时电容 |
 
-固件使用 PCA9848A I2C 多路复用器，默认地址 `0x70`：
+---
 
-- ESP32-C3 `GPIO4` -> PCA9848A `SDA`
-- ESP32-C3 `GPIO5` -> PCA9848A `SCL`
-- OLED1 接 PCA9848A 通道 0，显示 CPU / GPU / RAM 占用率
-- OLED2 接 PCA9848A 通道 1，显示 CPU 温度
-- OLED3 接 PCA9848A 通道 2，显示 GPU 温度
+## 三、 AXP2101 电源树分配
 
-三块 OLED 的 I2C 地址都使用 `0x3C`。
+| AXP2101 输出轨 | 设定电压 | 供电对象 | 设计说明 |
+| :--- | :--- | :--- | :--- |
+| **`VSYS`** | 3.5V ~ 4.5V | **`MAX98357A` (`VDD`)**<br>**屏幕 Pin 10 (`VBAT`)**<br>**`PCF8563BS` (`VDD`) & `CHGLED`** | 直接供功放，避免峰值拉垮 3.3V；满足屏幕 `VBAT` 要求；RTC 与充电灯在关机时仍可由电池/USB 维持供电 |
+| **`DCDC1`** *(默认开启)* | **3.3V** | **ESP32-S3-WROOM-1**<br>**屏幕 `VCI`(9)、`IOVCC`(8)**<br>**`QMI8658A`、`SHT40`、`VEML6030`、`VL53L0X`**<br>**`WS2812B-2020-V6`、`TXS0104E` (`VCCB`)** | 主数字 3.3V 电源；屏幕 Pin 11 `VCI_EN` 通过 10kΩ 上拉至 3.3V |
+| **`ALDO1`** | **3.3V** | **`ICS-43434` (`VDD`)** | 独立 LDO 供数字麦克风，隔离 DCDC 开关纹波 |
+| **`ALDO2`** | **1.8V** | **`TXS0104E` (`VCCA`)** | 为触摸芯片 `CST9220` 的 1.8V 信号提供电平转换参考电压 |
+| **`PWRON`** | — | **背面电源按键 (`SW5`)** | 长按硬件开关机，短按触发 `PMU_IRQ` 唤醒 |
 
-命令行编译固件：
+---
 
-```powershell
-.\scripts\build-firmware.ps1
-```
+## 四、 屏幕 31P 连接器（`OK-F302-31115`）接线核对
 
-烧录固件，按实际串口替换 `COM4`：
+对照 `H0216F002AMT003A V2` 规格书（QSPI 模式）：
 
-```powershell
-.\scripts\flash-firmware.ps1 -Port COM4
-```
+- **电源与地**：
+  - `GND` (1, 7, 12, 22, 25, 28, 31) → 全接 `GND`
+  - `IOVCC` (8)、`VCI` (9) → 接 `3.3V (DCDC1)`，就近放置 `0.1μF` + `1μF` 电容
+  - `VBAT` (10) → 接 `VSYS`（加 `10μF` + `0.1μF`）
+  - `VCI_EN` (11) → 10kΩ 上拉至 `3.3V`
+  - `TP 3.3` (6) → 规格书标注为 `Touch panel Power output`，悬空或仅接 `1μF` 对地滤波
+  - `MTP PWR` (13) → 悬空（NC）
+- **触摸 4 线**（经 `TXS0104E` 1.8V↔3.3V 转换后连 ESP32）：
+  - `TP_INT` (2)、`TP_RST` (3)、`TP_SDA` (4)、`TP_SCL` (5)
+- **QSPI 显示 8 线**（直连 ESP32-S3）：
+  - `RESET` (14)、`CSX` (15)、`SDI RDX` (16, D0)、`DCX` (17, D1)、`WRX SCL` (18, SCLK)、`D(1)` (19, D3)、`D(0)` (20, D2)、`TE` (21)
+- **MIPI 引脚**（QSPI 模式下不用）：
+  - `D1P/D1N` (23, 24)、`CLKP/CLKN` (26, 27)、`D0P/D0N` (29, 30) → 全部悬空（NC）
 
-脚本默认使用和当前 Arduino IDE 相同的 ESP32-C3 参数：
+---
 
-```text
-UploadSpeed=115200
-CDCOnBoot=cdc
-FlashFreq=40
-FlashMode=dio
-EraseFlash=all
-```
+## 五、 44×45mm PCB 布局与结构避坑要点
 
-网页配置页位于：
+1. **正反面与边缘分工**：
+   - **正面（贴屏面 `F.Cu`）**：仅放置 31P FPC 座子（`J1`）及不需对外接触的内部低矮器件——电平转换（`U3`）、硬件 RTC（`U8`/`Y1`/`TP1`）与就近阻容（`C22` 选用 0805 薄型 `≤ 0.95 mm`），避开 1.45 mm 屏背凸起区；正面无需开任何传感器窗口，保证屏幕投影即整机最小尺寸。
+   - **背面与侧边（`B.Cu`）**：放置所有对外采光/透气/交互传感器（`U5` `SHT40` 下沿热隔离槽、`U9` `VEML6030`、`U10` `VL53L0X`、`U6` 麦克风），以及 `ESP32-S3-WROOM-1`（`114.30, 113.90`）、`AXP2101`（含电感）、`QMI8658A`、`MAX98357A`、`J3` 电池座（`136.55, 140.60`，`0°` 朝上插入并留 5.5 mm 通道）、`CHGLED`/`WS2812B`、背面下方正中心 4P 直插磁吸座（`J5`，`Y=141.15 mm`）与调试电源按键（`RST`/`BOOT`/`PWRON`）；**正视右侧正中心**放置 Type-C（`J2`，`Y=122.50`），**正视左侧正中心**对称放置 3 颗可编程侧按开关（`SW1`~`SW3`，`Y=115.50/122.50/129.50`）；PCB 四角已倒 **`R7.95 mm` 大圆角**与屏幕盖板完全贴合（无安装孔，采用卡槽/包边等结构固定）。
+   - **直插磁吸座安全隔离**：`J5` 焊接后需在 `F.Cu`（正面）齐板剪平引脚，并贴 Kapton/麦拉绝缘片隔离屏幕弯折 FPC。
 
-```text
-hardwareMonitor\data\index.html
-```
+---
 
-上传网页到 SPIFFS：
+## 六、 配套磁吸底座 PCB 与 FreeCAD 外壳工程
 
-```powershell
-.\scripts\upload-data.ps1 -Port COM4
-```
-
-如果改了网页文件，只需要重新执行 `upload-data.ps1`，不需要重新编译固件。
-
-## Web 配置
-
-ESP32-C3 启动后会先连接默认 WiFi：
-
-```text
-SSID: LanaoTech
-Password: lanao2025
-```
-
-连接成功后会在串口打印路由器分配的 IP，例如：
-
-```text
-station ip=192.168.1.23
-```
-
-如果连接失败，才会启动配置热点：
-
-```text
-SSID: ESP32-Monitor
-Password: none
-```
-
-连接热点后打开：
-
-```text
-http://192.168.4.1/
-```
-
-网页里可以保存 WiFi，并切换显示模式：
-
-- 当前样式：OLED1 显示 CPU / GPU / RAM 占用率，OLED2 显示 CPU 温度，OLED3 显示 GPU 温度
-- 分屏温度：OLED1 显示 CPU 温度，OLED2 显示 GPU 温度，OLED3 显示 RAM 占用率
-
-保存后的显示模式会写入 ESP32 flash，重启后仍然保留。
-
-如果 PCA9848A 模块改过地址脚，请同步修改 `hardwareMonitor/Config.h` 里的 `PCA9848A_ADDR`。
-
-## 构建 Windows 程序
-
-需要 Rust 工具链。运行：
-
-```powershell
-.\scripts\build-monitor-setup.ps1
-```
-
-生成文件：
-
-```text
-dist\ESP32HardwareMonitor.exe
-```
-
-## 使用
-
-双击 `ESP32HardwareMonitor.exe` 后会静默完成安装并启动后台监控，不显示成功确认窗口：
-
-- 复制自身到 `%LOCALAPPDATA%\ESP32HardwareMonitor\ESP32HardwareMonitorAgent.exe`
-- 写入当前用户的开机自启动
-- 启动后台监控进程
-- 自动扫描 ESP32-C3 / Espressif / 常见 USB 串口并发送数据
-
-登录 Windows 后，主程序会通过当前用户的开机启动项在后台运行，不显示控制台或确认窗口。
-
-日志文件：
-
-```text
-%LOCALAPPDATA%\ESP32HardwareMonitor\monitor.log
-```
-
-普通权限的温度读取依赖会在构建时下载 LibreHardwareMonitor，并打包进 `ESP32HardwareMonitor.exe`。后台启动后会自动释放到：
-
-```text
-%LOCALAPPDATA%\ESP32HardwareMonitor\LibreHardwareMonitor\
-```
-
-如果想使用自己下载的 LibreHardwareMonitor，可以设置环境变量 `LIBRE_HARDWARE_MONITOR_DIR` 指向它。日志中出现 `libre_missing` 表示依赖目录不存在；日志中出现 `CPU_TEMP=NA;GPU_TEMP=NA` 表示程序路径已经打通，但当前权限/硬件/驱动没有暴露温度传感器。Intel UHD / Iris 核显常见情况是能读取频率、功耗、占用率，但没有单独的 GPU 温度传感器，此时第三块 OLED 会显示空值。
-
-部分 AMD Ryzen CPU（包括本机的 5700X3D）需要 LibreHardwareMonitor 使用的 PawnIO 驱动。首次需要时，以普通方式运行下面命令，并在 Windows 权限提示中确认；程序不会在后台静默安装驱动：
-
-```powershell
-& "$env:LOCALAPPDATA\ESP32HardwareMonitor\ESP32HardwareMonitorAgent.exe" --install-pawnio
-```
-
-安装完成后，后台监控会在下一次采样时自动重试 CPU 温度。
-
-PawnIO 为保护 CPU 寄存器，只允许高权限进程读取 Ryzen 温度。因此驱动安装完成后还需要执行一次下面的设置；它会显示一次 Windows 权限确认，用于把仅负责温度的助手安装到受保护的 `Program Files` 目录，并注册一个受保护的“登录时最高可用权限”任务：
-
-```powershell
-& "$env:LOCALAPPDATA\ESP32HardwareMonitor\ESP32HardwareMonitorAgent.exe" --enable-elevated-temperature
-```
-
-这一次设置完成后，后续每次登录不会再出现 UAC、控制台或确认窗口：普通主程序仍以普通权限静默运行并发送串口数据；受保护的温度助手在后台读取 CPU/GPU 温度，并通过 `%PROGRAMDATA%\ESP32HardwareMonitor\temperature.txt` 提供给主程序。助手及其 DLL 位于 `C:\Program Files\ESP32HardwareMonitor\`，普通用户无权修改。
-
-如需移除这个高权限温度任务（同样只会出现一次权限确认）：
-
-```powershell
-& "$env:LOCALAPPDATA\ESP32HardwareMonitor\ESP32HardwareMonitorAgent.exe" --disable-elevated-temperature
-```
-
-卸载开机自启动：
-
-```powershell
-& "$env:LOCALAPPDATA\ESP32HardwareMonitor\ESP32HardwareMonitorAgent.exe" --uninstall
-```
-
-如果已启用高权限温度任务，请先执行 `--disable-elevated-temperature`，再执行 `--uninstall`。
+1. **底座转接板 PCB**（`hardware/esp32-monitor-dock/`，47.00 × 18.00 × 1.60 mm）：
+   - `USB4105-GF-A` Type-C 输入 + `5.1kΩ` CC 下拉 + `USBLC6-2SC6` ESD + 电源指示灯 + 4Pin 2.54 mm 弹簧针磁吸座 `J2`。
+   - 面对面吸合配对已核对（底座 `J2.1~4` ↔ 主机 `J5.4~1`：`USB_D-` / `USB_D+` / `GND` / `VBUS`），打样前请实测来料磁极与焊后高度。
+2. **FreeCAD 参数化外壳与 18° 桌面底座**（`hardware/esp32-monitor-v2-enclosure/`）：
+   - 包含 `build_enclosure_and_dock.py`、`esp32-monitor-v2-enclosure.FCStd`、以及导出好的 `STEP/`（含 `Assembly.step`）和可 3D 打印 `STL/`（`FrontCase`、`BackCover`、3×`ButtonCap`、`DockBody`、`DockBase`），详见 `hardware/esp32-monitor-v2-enclosure/尺寸核对.md`。
+2. **屏幕背面凸起与排线弯折避让**：
+   - 屏幕背面 FPC 元件区凸出泡棉约 **1.45 mm**，下沿排线凸出 **0.81 mm** 弯折。PCB 正面对应元件区需开槽避让或用 1.5mm 厚泡棉垫高，PCB 下沿需适当缩进留出弯折半径。
+3. **WROOM 天线净空**：
+   - `ESP32-S3-WROOM-1` 顶部天线区域正反两面禁止铺铜与走线，且尽量靠板边放置以减少屏幕背面金属散热膜对 Wi-Fi/BLE 信号的屏蔽（亦可改用带 IPEX 座子的 `WROOM-1U` 外接天线）。
+4. **SHT40 热隔离**：
+   - 将 `SHT40` 置于 PCB 最角落并铣出 U 型隔离槽，远离 `AXP2101` 和 `ESP32-S3`，外壳对应位置开透气孔。
+5. **电池 NTC 与麦克风声孔**：
+   - 若使用无 NTC 的 2 线锂电池，**务必在 AXP2101 的 `TS` 引脚对地接 10kΩ 电阻**，否则无法充电。
+   - 底部收音 MEMS 麦克风（`ICS-43434`）需在焊盘中心开 Ø0.8~1.0mm 非金属化通孔（NPTH），焊接/洗板时严禁进助焊剂。
