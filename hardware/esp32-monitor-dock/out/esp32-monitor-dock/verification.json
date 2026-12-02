@@ -1,0 +1,84 @@
+{
+  "board": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_pcb",
+  "source_sha256": "76753ec164e84faf42b3d66c6a24b0f2c4a603344d4db2121728d38c0719ff29",
+  "project": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\out\\esp32-monitor-dock\\build\\esp32-monitor-dock_eprj3\\esp32-monitor-dock.eprj3",
+  "archive": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\out\\esp32-monitor-dock\\esp32-monitor-dock.epro2",
+  "stats": {
+    "named_nets": {
+      "source": 9,
+      "output": 9
+    },
+    "footprints": {
+      "source": 11,
+      "output": 11
+    },
+    "footprint_definitions": 9,
+    "library_pad_records": 43,
+    "pad_instances": {
+      "source": 46,
+      "output": 46
+    },
+    "pad_net_links": {
+      "source": 42,
+      "output": 42
+    },
+    "custom_pad_instances": {
+      "source": 0,
+      "output": 0
+    },
+    "paste_apertures": {
+      "source": 0,
+      "output": 0
+    },
+    "footprint_keepouts": {
+      "source": 0,
+      "output": 0
+    },
+    "footprint_silkscreen": {
+      "source": 31,
+      "output": 31
+    },
+    "straight_tracks": {
+      "source": 69,
+      "output": 69
+    },
+    "routing_arcs": {
+      "source": 0,
+      "output": 0
+    },
+    "vias": {
+      "source": 16,
+      "output": 16
+    },
+    "line_records": 69,
+    "copper_pours": {
+      "source": 2,
+      "output": 2
+    },
+    "board_keepouts": {
+      "source": 0,
+      "output": 0
+    },
+    "board_silkscreen_and_annotation_text": {
+      "source": 15,
+      "output": 15
+    },
+    "source_board_text_without_designators": 6,
+    "documentation_graphics": {
+      "source": 0,
+      "output": 0
+    },
+    "outline_loops": 1,
+    "outline_segments": 4,
+    "edge_straight_segments": {
+      "source": 4,
+      "output": 4
+    },
+    "edge_arcs": {
+      "source": 0,
+      "output": 0
+    }
+  },
+  "ok": true,
+  "errors": []
+}

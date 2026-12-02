@@ -1,0 +1,85 @@
+{
+  "board": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pcb",
+  "source_sha256": "abd10fff353e79dce120a49268900737ad1adcf9089c5a9bcb3e39556bbd5ba4",
+  "project": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\out\\esp32-monitor-v2\\build\\esp32-monitor-v2_eprj3\\esp32-monitor-v2.eprj3",
+  "archive": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\out\\esp32-monitor-v2\\esp32-monitor-v2.epro2",
+  "stats": {
+    "physical_stack_layers": 13,
+    "named_nets": {
+      "source": 112,
+      "output": 112
+    },
+    "footprints": {
+      "source": 85,
+      "output": 85
+    },
+    "footprint_definitions": 31,
+    "library_pad_records": 279,
+    "pad_instances": {
+      "source": 387,
+      "output": 387
+    },
+    "pad_net_links": {
+      "source": 384,
+      "output": 384
+    },
+    "custom_pad_instances": {
+      "source": 1,
+      "output": 1
+    },
+    "paste_apertures": {
+      "source": 30,
+      "output": 30
+    },
+    "footprint_keepouts": {
+      "source": 5,
+      "output": 5
+    },
+    "footprint_silkscreen": {
+      "source": 260,
+      "output": 260
+    },
+    "straight_tracks": {
+      "source": 1473,
+      "output": 1473
+    },
+    "routing_arcs": {
+      "source": 0,
+      "output": 0
+    },
+    "vias": {
+      "source": 302,
+      "output": 302
+    },
+    "line_records": 1473,
+    "copper_pours": {
+      "source": 7,
+      "output": 7
+    },
+    "board_keepouts": {
+      "source": 6,
+      "output": 6
+    },
+    "board_silkscreen_and_annotation_text": {
+      "source": 77,
+      "output": 77
+    },
+    "source_board_text_without_designators": 21,
+    "documentation_graphics": {
+      "source": 8,
+      "output": 8
+    },
+    "outline_loops": 2,
+    "outline_segments": 1398,
+    "edge_straight_segments": {
+      "source": 10,
+      "output": 10
+    },
+    "edge_arcs": {
+      "source": 10,
+      "output": 10
+    }
+  },
+  "ok": true,
+  "errors": []
+}

@@ -1,0 +1,343 @@
+{
+  "F_Cu.gtl": {
+    "kicad": {
+      "area_mm2": 760.005559,
+      "bounds_mm": [
+        109.5005,
+        -117.4995,
+        155.4995,
+        -100.5005
+      ]
+    },
+    "eda": {
+      "area_mm2": 797.584907,
+      "bounds_mm": [
+        109.25654,
+        -117.74346,
+        155.74346,
+        -100.25654
+      ]
+    },
+    "kicad_only_mm2": 2.366503,
+    "eda_only_mm2": 39.945852,
+    "kicad_only_outside_10um_mm2": 1.840371,
+    "eda_only_outside_10um_mm2": 38.687207
+  },
+  "B_Cu.gbl": {
+    "kicad": {
+      "area_mm2": 706.916611,
+      "bounds_mm": [
+        109.5005,
+        -117.4995,
+        155.4995,
+        -100.5005
+      ]
+    },
+    "eda": {
+      "area_mm2": 733.906745,
+      "bounds_mm": [
+        109.25654,
+        -117.74346,
+        155.74346,
+        -100.25654
+      ]
+    },
+    "kicad_only_mm2": 12.955763,
+    "eda_only_mm2": 39.945897,
+    "kicad_only_outside_10um_mm2": 10.825911,
+    "eda_only_outside_10um_mm2": 38.687207
+  },
+  "In1_Cu.g1": {
+    "kicad": {
+      "area_mm2": 0.0,
+      "bounds_mm": null
+    },
+    "eda": {
+      "area_mm2": 0.0,
+      "bounds_mm": null
+    },
+    "kicad_only_mm2": 0.0,
+    "eda_only_mm2": 0.0,
+    "kicad_only_outside_10um_mm2": 0.0,
+    "eda_only_outside_10um_mm2": 0.0
+  },
+  "In2_Cu.g2": {
+    "kicad": {
+      "area_mm2": 0.0,
+      "bounds_mm": null
+    },
+    "eda": {
+      "area_mm2": 0.0,
+      "bounds_mm": null
+    },
+    "kicad_only_mm2": 0.0,
+    "eda_only_mm2": 0.0,
+    "kicad_only_outside_10um_mm2": 0.0,
+    "eda_only_outside_10um_mm2": 0.0
+  },
+  "F_Silkscreen.gto": {
+    "kicad": {
+      "area_mm2": 19.743697,
+      "bounds_mm": [
+        110.34,
+        -116.425964,
+        141.480653,
+        -100.51
+      ]
+    },
+    "eda": {
+      "area_mm2": 19.301213,
+      "bounds_mm": [
+        110.34309,
+        -116.42577,
+        141.48048,
+        -100.51
+      ]
+    },
+    "kicad_only_mm2": 0.557992,
+    "eda_only_mm2": 0.115508,
+    "kicad_only_outside_10um_mm2": 0.46742,
+    "eda_only_outside_10um_mm2": 0.066063
+  },
+  "B_Silkscreen.gbo": {
+    "kicad": {
+      "area_mm2": 6.979199,
+      "bounds_mm": [
+        131.455,
+        -114.105947,
+        154.73,
+        -103.06595
+      ]
+    },
+    "eda": {
+      "area_mm2": 6.888139,
+      "bounds_mm": [
+        131.455,
+        -114.10595,
+        154.73,
+        -103.0661
+      ]
+    },
+    "kicad_only_mm2": 0.091409,
+    "eda_only_mm2": 0.00035,
+    "kicad_only_outside_10um_mm2": 0.075761,
+    "eda_only_outside_10um_mm2": 0.0
+  },
+  "F_Mask.gts": {
+    "kicad": {
+      "area_mm2": 21.216288,
+      "bounds_mm": [
+        110.85,
+        -116.15,
+        154.82,
+        -101.7
+      ]
+    },
+    "eda": {
+      "area_mm2": 21.216288,
+      "bounds_mm": [
+        110.85,
+        -116.15,
+        154.82,
+        -101.7
+      ]
+    },
+    "kicad_only_mm2": 0.0,
+    "eda_only_mm2": 0.0,
+    "kicad_only_outside_10um_mm2": 0.0,
+    "eda_only_outside_10um_mm2": 0.0
+  },
+  "B_Mask.gbs": {
+    "kicad": {
+      "area_mm2": 41.619956,
+      "bounds_mm": [
+        110.85,
+        -116.15,
+        154.82,
+        -101.7
+      ]
+    },
+    "eda": {
+      "area_mm2": 41.619956,
+      "bounds_mm": [
+        110.85,
+        -116.15,
+        154.82,
+        -101.7
+      ]
+    },
+    "kicad_only_mm2": 0.0,
+    "eda_only_mm2": 0.0,
+    "kicad_only_outside_10um_mm2": 0.0,
+    "eda_only_outside_10um_mm2": 0.0
+  },
+  "F_Paste.gtp": {
+    "kicad": {
+      "area_mm2": 0.0,
+      "bounds_mm": null
+    },
+    "eda": {
+      "area_mm2": 0.0,
+      "bounds_mm": null
+    },
+    "kicad_only_mm2": 0.0,
+    "eda_only_mm2": 0.0,
+    "kicad_only_outside_10um_mm2": 0.0,
+    "eda_only_outside_10um_mm2": 0.0
+  },
+  "B_Paste.gbp": {
+    "kicad": {
+      "area_mm2": 27.343193,
+      "bounds_mm": [
+        131.775,
+        -112.8,
+        154.82,
+        -101.7
+      ]
+    },
+    "eda": {
+      "area_mm2": 27.343193,
+      "bounds_mm": [
+        131.775,
+        -112.8,
+        154.82,
+        -101.7
+      ]
+    },
+    "kicad_only_mm2": 0.0,
+    "eda_only_mm2": 0.0,
+    "kicad_only_outside_10um_mm2": 0.0,
+    "eda_only_outside_10um_mm2": 0.0,
+    "J1_SH": [
+      {
+        "center": [
+          145.68,
+          -102.6
+        ],
+        "kicad": {
+          "area_mm2": 1.584881,
+          "bounds_mm": [
+            145.18,
+            -103.5,
+            146.18,
+            -101.7
+          ]
+        },
+        "eda": {
+          "area_mm2": 1.584881,
+          "bounds_mm": [
+            145.18,
+            -103.5,
+            146.18,
+            -101.7
+          ]
+        },
+        "kicad_only_mm2": 0.0,
+        "eda_only_mm2": 0.0,
+        "kicad_only_outside_10um_mm2": 0.0,
+        "eda_only_outside_10um_mm2": 0.0
+      },
+      {
+        "center": [
+          145.68,
+          -106.78
+        ],
+        "kicad": {
+          "area_mm2": 2.02009,
+          "bounds_mm": [
+            145.18,
+            -107.83,
+            146.78,
+            -105.73
+          ]
+        },
+        "eda": {
+          "area_mm2": 2.02009,
+          "bounds_mm": [
+            145.18,
+            -107.83,
+            146.78,
+            -105.73
+          ]
+        },
+        "kicad_only_mm2": 0.0,
+        "eda_only_mm2": 0.0,
+        "kicad_only_outside_10um_mm2": 0.0,
+        "eda_only_outside_10um_mm2": 0.0
+      },
+      {
+        "center": [
+          154.32,
+          -102.6
+        ],
+        "kicad": {
+          "area_mm2": 1.584881,
+          "bounds_mm": [
+            153.82,
+            -103.5,
+            154.82,
+            -101.7
+          ]
+        },
+        "eda": {
+          "area_mm2": 1.584881,
+          "bounds_mm": [
+            153.82,
+            -103.5,
+            154.82,
+            -101.7
+          ]
+        },
+        "kicad_only_mm2": 0.0,
+        "eda_only_mm2": 0.0,
+        "kicad_only_outside_10um_mm2": 0.0,
+        "eda_only_outside_10um_mm2": 0.0
+      },
+      {
+        "center": [
+          154.32,
+          -106.78
+        ],
+        "kicad": {
+          "area_mm2": 2.02009,
+          "bounds_mm": [
+            153.22,
+            -107.83,
+            154.82,
+            -105.73
+          ]
+        },
+        "eda": {
+          "area_mm2": 2.02009,
+          "bounds_mm": [
+            153.22,
+            -107.83,
+            154.82,
+            -105.73
+          ]
+        },
+        "kicad_only_mm2": 0.0,
+        "eda_only_mm2": 0.0,
+        "kicad_only_outside_10um_mm2": 0.0,
+        "eda_only_outside_10um_mm2": 0.0
+      }
+    ]
+  },
+  "Edge_Cuts.gm1": {
+    "kicad_length_mm": 130.0,
+    "eda_length_mm": 130.0,
+    "hausdorff_mm": 0.0
+  },
+  "PTH": {
+    "kicad_count": 24,
+    "eda_count": 24,
+    "kicad_only": [],
+    "eda_only": []
+  },
+  "NPTH": {
+    "kicad_count": 4,
+    "eda_count": 4,
+    "kicad_only": [],
+    "eda_only": []
+  }
+}

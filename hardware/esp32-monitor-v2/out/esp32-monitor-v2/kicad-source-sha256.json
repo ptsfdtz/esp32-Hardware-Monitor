@@ -1,0 +1,310 @@
+{
+  "matched": true,
+  "matched_source_file_count": 30,
+  "pcb_before_sha256": "ABD10FFF353E79DCE120A49268900737AD1ADCF9089C5A9BCB3E39556BBD5BA4",
+  "pcb_after_sha256": "ABD10FFF353E79DCE120A49268900737AD1ADCF9089C5A9BCB3E39556BBD5BA4",
+  "files_before": [
+    {
+      "Algorithm": "SHA256",
+      "Hash": "6A77A9EAAB3DEB2087D4F1D22C5F4B41ABDA97C95F887869C34CF22962D0F5B3",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.kicad_sym"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "D45EEBD5CB9FAACE255D4EC95A0F9484EFDE898359507B02E2BA9BBB3EF6D857",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\C_0603_1608Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "E890BDF55FA18FC6DF6878EB1B5251A991E1B93985509175EB269D3D002880B4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\C_0805_2012Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "923EDC26771553CC36919E187C64D599DA73E11C1F4F3E52C80B86512036FAFF",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\LED_0603_1608Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "AB1D08FED2295468AB5F86B07E2BAA1A2474C88773AF1B90DEF4D108FC2F60C6",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\MagPogo_4P_P2.54_DIP.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A817C3C863EA099BEDFCE33875FD5FB54A7B02E2F54040C7337687C443A0648A",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\MountingHole_2.3mm_M2.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "03FC7902B2661DF01B4D828FDB6EAB9EDDF974E7130ED2B98892607387A50C4B",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\R_0603_1608Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "EA29040BED73E5DFA455E36F2C9324B0DE7782C5A6CF79040B7D885FF766FDB4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\SOT-23-6.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "012DA5BAC71F8E9D4F59D0F7041C3CD8E1E5AF3A3D297354B974F61AB24E8691",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "63AC886113F0F0FA6011433895F41718B8DD02FCDA8317A1C45C73F2ECF94C0A",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_dru"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "76753EC164E84FAF42B3D66C6A24B0F2C4A603344D4DB2121728D38C0719FF29",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_pcb"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "CCB139097DB88F570C7FC0E1C7FD7709BAF58B92BB4930082C1225577194F816",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_prl"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A01A9224482DC8A913FD03E36CBA095B4A8212641BD02F7E384EF38C99252687",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_pro"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "488F17E482C520591CCFF34E5924CDD40CB47EAD23B1BB1B312C3AEE41AAC016",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_sch"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "AD8FCACB4B26CCF57E5B05E746690809D535133AF7275D6CA9D9D5BCAB94100E",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\fp-lib-table"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A6C9943245D9FF6546F7D21B5289B1A8C5AF3B654E14B044A9B028B0890CBA57",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\sym-lib-table"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "ABD10FFF353E79DCE120A49268900737AD1ADCF9089C5A9BCB3E39556BBD5BA4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pcb"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "0CADF01A8481A8406CC7EB732B21B44EA045D7C005B31D5CDB7A1FD9B8EAA1FD",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_prl"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "46322044D76CF3A3DBA4FA434C9919EE109C4873069208C4683AC4724A6C3275",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pro"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "518D8E0F706DA0B6C6B4848011846B52F6456E6677F32DAE05CB91B3B500E581",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_sch"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "7D98A2DBBF1A88604BCBA7E109BA79AD7225C8F20385317239932EF2C123D66F",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\fp-lib-table"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "59AF7104EA45F5D18844345008A84A15EE970F3423620464C8D1F96630A49033",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.kicad_sym"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "571A061562B27DC25AF3207E41937BBA3941D569B03A0DF2F2779F5E9B9EB11B",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\Dock_4P_2.54mm_D1.8.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "FB568155256D83462B57CEEAAFB0ABEA1D27946D7E62946CCCD871B8E98016D4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\ICS-43434_Port0.9mm.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "3E71567E5D27B6514F1097C9BC5BD0F19988AFD4BE20AF38D8F740A2C33C3FD1",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\MagPogo_4P_P2.54_DIP.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A85A3D9545D8D7115CEB5BC32EF86FCB32F352F0DCCDD68570F361B47B03DC00",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\OCN_OK-F302-31115.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "1A488CFE259D3CD6636E1F359C3526D78E18F5EFF72AA7893B45FEF8528495AA",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\Speaker_WirePads_2P.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "3EBCDBC8E5980BCC3D1F644850D113C5C0BDD3D64C5C3EBEE62CF32E1538EFC5",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\SW_SPST_B3U-3000P_Edge.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "664522D237ACEEDFCC68F321D45A7B9CB70EE7713D4AB7983FEEC1DB393D5050",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\Vishay_VEML6030.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "9D797CFB8E69B84EB103E5740671E7E504AEBAD821913D8F0D34DAD23189EA2D",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\sym-lib-table"
+    }
+  ],
+  "files_after": [
+    {
+      "Algorithm": "SHA256",
+      "Hash": "6A77A9EAAB3DEB2087D4F1D22C5F4B41ABDA97C95F887869C34CF22962D0F5B3",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.kicad_sym"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "D45EEBD5CB9FAACE255D4EC95A0F9484EFDE898359507B02E2BA9BBB3EF6D857",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\C_0603_1608Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "E890BDF55FA18FC6DF6878EB1B5251A991E1B93985509175EB269D3D002880B4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\C_0805_2012Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "923EDC26771553CC36919E187C64D599DA73E11C1F4F3E52C80B86512036FAFF",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\LED_0603_1608Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "AB1D08FED2295468AB5F86B07E2BAA1A2474C88773AF1B90DEF4D108FC2F60C6",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\MagPogo_4P_P2.54_DIP.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A817C3C863EA099BEDFCE33875FD5FB54A7B02E2F54040C7337687C443A0648A",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\MountingHole_2.3mm_M2.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "03FC7902B2661DF01B4D828FDB6EAB9EDDF974E7130ED2B98892607387A50C4B",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\R_0603_1608Metric.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "EA29040BED73E5DFA455E36F2C9324B0DE7782C5A6CF79040B7D885FF766FDB4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\SOT-23-6.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "012DA5BAC71F8E9D4F59D0F7041C3CD8E1E5AF3A3D297354B974F61AB24E8691",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\Dock.pretty\\USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "63AC886113F0F0FA6011433895F41718B8DD02FCDA8317A1C45C73F2ECF94C0A",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_dru"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "76753EC164E84FAF42B3D66C6A24B0F2C4A603344D4DB2121728D38C0719FF29",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_pcb"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "CCB139097DB88F570C7FC0E1C7FD7709BAF58B92BB4930082C1225577194F816",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_prl"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A01A9224482DC8A913FD03E36CBA095B4A8212641BD02F7E384EF38C99252687",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_pro"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "488F17E482C520591CCFF34E5924CDD40CB47EAD23B1BB1B312C3AEE41AAC016",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_sch"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "AD8FCACB4B26CCF57E5B05E746690809D535133AF7275D6CA9D9D5BCAB94100E",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\fp-lib-table"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A6C9943245D9FF6546F7D21B5289B1A8C5AF3B654E14B044A9B028B0890CBA57",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\sym-lib-table"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "ABD10FFF353E79DCE120A49268900737AD1ADCF9089C5A9BCB3E39556BBD5BA4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pcb"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "0CADF01A8481A8406CC7EB732B21B44EA045D7C005B31D5CDB7A1FD9B8EAA1FD",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_prl"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "46322044D76CF3A3DBA4FA434C9919EE109C4873069208C4683AC4724A6C3275",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_pro"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "518D8E0F706DA0B6C6B4848011846B52F6456E6677F32DAE05CB91B3B500E581",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\esp32-monitor-v2.kicad_sch"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "7D98A2DBBF1A88604BCBA7E109BA79AD7225C8F20385317239932EF2C123D66F",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\fp-lib-table"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "59AF7104EA45F5D18844345008A84A15EE970F3423620464C8D1F96630A49033",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.kicad_sym"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "571A061562B27DC25AF3207E41937BBA3941D569B03A0DF2F2779F5E9B9EB11B",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\Dock_4P_2.54mm_D1.8.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "FB568155256D83462B57CEEAAFB0ABEA1D27946D7E62946CCCD871B8E98016D4",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\ICS-43434_Port0.9mm.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "3E71567E5D27B6514F1097C9BC5BD0F19988AFD4BE20AF38D8F740A2C33C3FD1",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\MagPogo_4P_P2.54_DIP.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "A85A3D9545D8D7115CEB5BC32EF86FCB32F352F0DCCDD68570F361B47B03DC00",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\OCN_OK-F302-31115.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "1A488CFE259D3CD6636E1F359C3526D78E18F5EFF72AA7893B45FEF8528495AA",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\Speaker_WirePads_2P.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "3EBCDBC8E5980BCC3D1F644850D113C5C0BDD3D64C5C3EBEE62CF32E1538EFC5",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\SW_SPST_B3U-3000P_Edge.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "664522D237ACEEDFCC68F321D45A7B9CB70EE7713D4AB7983FEEC1DB393D5050",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\Monitor.pretty\\Vishay_VEML6030.kicad_mod"
+    },
+    {
+      "Algorithm": "SHA256",
+      "Hash": "9D797CFB8E69B84EB103E5740671E7E504AEBAD821913D8F0D34DAD23189EA2D",
+      "Path": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-v2\\sym-lib-table"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "editorVersion": "4.1.60",
+  "board": "esp32-monitor-v2 / PCB1",
+  "mode": "online",
+  "fullDrcChecks": 141,
+  "errors": 0,
+  "warnings": 0,
+  "displayedResult": "DRC检查完成，未发现问题",
+  "ctrlS": "保存成功",
+  "sourceLockedCopperFills": 100,
+  "sourcePasteFillsAdded": 4,
+  "nativePouredRecordsRetainedByOnlineArchive": 7,
+  "linkedNativePouredRecordsAfterReopen": 0
+}

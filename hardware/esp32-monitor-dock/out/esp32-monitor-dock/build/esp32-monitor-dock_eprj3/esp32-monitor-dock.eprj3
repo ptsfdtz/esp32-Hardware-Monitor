@@ -1,0 +1,53 @@
+{
+  "name": "esp32-monitor-dock",
+  "owner_uuid": "13867efa4799444c",
+  "creator_uuid": "64608e4f01564f23",
+  "created_at": "2026-01-01 00:00:00",
+  "updated_at": "2026-01-01 00:00:00",
+  "modifier_uuid": "ce0b3cea196c4c9a",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 1,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "7579e5f4b80c4f63": {
+        "uuid": "7579e5f4b80c4f63",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {},
+    "sheets": {},
+    "pcbs": {
+      "24203d37e9914e03": {
+        "uuid": "24203d37e9914e03",
+        "title": "PCB1",
+        "board": "7579e5f4b80c4f63",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796102528343",
+        "updateTime": 1796102528343
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "13867efa4799444c"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  }
+}

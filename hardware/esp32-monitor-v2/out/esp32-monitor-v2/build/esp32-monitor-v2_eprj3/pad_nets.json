@@ -1,0 +1,540 @@
+{
+ "3a696ed83ffe2acf": {
+  "1": "/RTC_XI",
+  "2": "/RTC_XO",
+  "3": "unconnected-(U8-NC-Pad3)",
+  "4": "unconnected-(U8-INT-Pad4)",
+  "5": "/GND",
+  "6": "/I2C_SDA",
+  "7": "/I2C_SCL",
+  "8": "/RTC_CLK",
+  "9": "/VSYS",
+  "10": "unconnected-(U8-NC-Pad10)",
+  "11": "unconnected-(U8-EP-Pad11)"
+ },
+ "dbb5063813abef74": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "df84b88a2418ca49": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "2a50850f1d9e0824": {
+  "1": "/ALDO2_1V8",
+  "2": "/TP_SDA_1V8",
+  "3": "/TP_SCL_1V8",
+  "4": "/TP_INT_1V8",
+  "5": "/TP_RST_1V8",
+  "6": "unconnected-(U3-NC-Pad6)",
+  "7": "/GND",
+  "8": "/ALDO2_1V8",
+  "9": "unconnected-(U3-NC-Pad9)",
+  "10": "/TP_RST",
+  "11": "/TP_INT",
+  "12": "/I2C_SCL",
+  "13": "/I2C_SDA",
+  "14": "/DCDC1_3V3"
+ },
+ "ddb8c37dd9c76370": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "23c65892de3517a6": {
+  "1": "/GND",
+  "2": "/TP_INT_1V8",
+  "3": "/TP_RST_1V8",
+  "4": "/TP_SDA_1V8",
+  "5": "/TP_SCL_1V8",
+  "6": "unconnected-(J1-TP_3.3_OUT-Pad6)",
+  "7": "/GND",
+  "8": "/DCDC1_3V3",
+  "9": "/DCDC1_3V3",
+  "10": "/VSYS",
+  "11": "/VCI_EN",
+  "12": "/GND",
+  "13": "unconnected-(J1-MTP_PWR-Pad13)",
+  "14": "/LCD_RST",
+  "15": "/LCD_CS",
+  "16": "/LCD_D0",
+  "17": "/LCD_D1",
+  "18": "/LCD_SCK",
+  "19": "/LCD_D3",
+  "20": "/LCD_D2",
+  "21": "/LCD_TE",
+  "22": "/GND",
+  "23": "unconnected-(J1-D1P-Pad23)",
+  "24": "unconnected-(J1-D1N-Pad24)",
+  "25": "/GND",
+  "26": "unconnected-(J1-CLKP-Pad26)",
+  "27": "unconnected-(J1-CLKN-Pad27)",
+  "28": "/GND",
+  "29": "unconnected-(J1-D0P-Pad29)",
+  "30": "unconnected-(J1-D0N-Pad30)",
+  "31": "/GND"
+ },
+ "a6520f7f525fa3ff": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "b60d36c0ae06b0ae": {
+  "1": "/RTC_CLK"
+ },
+ "81b32b42429c963d": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "d7b53a05ae51d7c5": {
+  "1": "/DCDC1_3V3",
+  "2": "/VCI_EN"
+ },
+ "1f08006acecda87d": {
+  "1": "/ALDO2_1V8",
+  "2": "/GND"
+ },
+ "9baabe5394efe860": {
+  "1": "/VSYS",
+  "2": "/CHG_A"
+ },
+ "4a7345015824909a": {
+  "1": "/CC2",
+  "2": "/GND"
+ },
+ "9cbe1d3abc446bbf": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "6b113618e119c7e1": {
+  "1": "/RTC_XI",
+  "2": "/GND"
+ },
+ "dda2f1f9a57d3da5": {
+  "1": "/RTC_XO",
+  "2": "/GND"
+ },
+ "76e941795555159a": {
+  "1": "/RTC_XI",
+  "2": "/RTC_XO"
+ },
+ "521d8a2881cb616f": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "54e3705a5b5661b3": {
+  "1": "/SW_CHG",
+  "2": "/VSYS"
+ },
+ "bd50c608c3d237e6": {
+  "1": "/I2C_SDA",
+  "2": "/I2C_SCL",
+  "3": "/DCDC1_3V3",
+  "4": "/GND"
+ },
+ "63e7d2dee6d1844d": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "c105c2fbfbf9d28a": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "3d538d0f50bbd856": {
+  "1": "/ALDO2_1V8",
+  "2": "/GND"
+ },
+ "3cffbaab19f7f110": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "7b4aa359d6dc5ef6": {
+  "1": "/DCDC1_3V3",
+  "2": "/TOF_XSHUT"
+ },
+ "f4d8010aef042d72": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "3c63788d20f4d1b3": {
+  "1": "/VMID",
+  "2": "/GND"
+ },
+ "a3692a94a0fe760b": {
+  "1": "/DCDC1_3V3",
+  "2": "/I2C_SCL"
+ },
+ "cefcea340d62750f": {
+  "1": "/RGB_GPIO42",
+  "2": "/RGB_DIN"
+ },
+ "c02585fda5f92833": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "90a26882ba38deee": {
+  "1": "/CC1",
+  "2": "/GND"
+ },
+ "1c3eda630d1b7b36": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "fba52402cde6e2b8": {
+  "1": "/GND",
+  "2": "/BTN1"
+ },
+ "85c87682ed2c9c7b": {
+  "1": "/GND",
+  "2": "/I2C_SDA",
+  "3": "unconnected-(U9-INT-Pad3)",
+  "4": "/GND",
+  "5": "/I2C_SCL",
+  "6": "/DCDC1_3V3"
+ },
+ "55cd5460da42f738": {
+  "1": "/TS",
+  "2": "/GND"
+ },
+ "2b1d681dede07528": {
+  "1": "/DCDC1_3V3",
+  "2": "/BOOT"
+ },
+ "bbf38c740caff11c": {
+  "1": "/VREF",
+  "2": "/GND"
+ },
+ "3fe57eb49e1d8e0f": {
+  "1": "/CHGLED",
+  "2": "/VREF",
+  "3": "/GND",
+  "4": "unconnected-(U2-FB3-Pad4)",
+  "5": "unconnected-(U2-LX3-Pad5)",
+  "6": "/VSYS",
+  "7": "/VSYS",
+  "8": "unconnected-(U2-LX4-Pad8)",
+  "9": "unconnected-(U2-FB4-Pad9)",
+  "10": "unconnected-(U2-CPUSLDO-Pad10)",
+  "11": "unconnected-(U2-DLDO2-Pad11)",
+  "12": "unconnected-(U2-BLDO1-Pad12)",
+  "13": "/VSYS",
+  "14": "unconnected-(U2-BLDO2-Pad14)",
+  "15": "unconnected-(U2-ALDO4-Pad15)",
+  "16": "unconnected-(U2-ALDO3-Pad16)",
+  "17": "/VSYS",
+  "18": "/ALDO1_3V3",
+  "19": "/ALDO2_1V8",
+  "20": "unconnected-(U2-DLDO1-Pad20)",
+  "21": "/DCDC1_3V3",
+  "22": "/LX1",
+  "23": "/VSYS",
+  "24": "/VSYS",
+  "25": "unconnected-(U2-LX2-Pad25)",
+  "26": "unconnected-(U2-FB2-Pad26)",
+  "27": "unconnected-(U2-VBACKUP-Pad27)",
+  "28": "/VRTC",
+  "29": "unconnected-(U2-PWROK-Pad29)",
+  "30": "/PWRON",
+  "31": "/TS",
+  "32": "unconnected-(U2-GPIO1-Pad32)",
+  "33": "/BAT",
+  "34": "/VSYS",
+  "35": "/SW_CHG",
+  "36": "/VMID",
+  "37": "/VBUS",
+  "38": "/PMU_IRQ",
+  "39": "/I2C_SDA",
+  "40": "/I2C_SCL",
+  "41": "/GND"
+ },
+ "dc15703b6ac29e54": {
+  "1": "/DCDC1_3V3",
+  "2": "/BTN2"
+ },
+ "54462007efc023ca": {
+  "1": "/EN",
+  "2": "/GND"
+ },
+ "87bf513d864f35fb": {
+  "1": "/GND",
+  "2": "/PWRON"
+ },
+ "8d8a1f69d24ee825": {
+  "1": "/ALDO1_3V3",
+  "2": "/GND"
+ },
+ "180855c7eba3a54f": {
+  "1": "/GND",
+  "2": "/BTN3"
+ },
+ "ae2b10e30783c68f": {
+  "1": "/BTN1",
+  "2": "/GND"
+ },
+ "ece43fe0c3741d21": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND",
+  "3": "/GND",
+  "4": "/GND",
+  "5": "/TOF_XSHUT",
+  "6": "/GND",
+  "7": "unconnected-(U10-GPIO1-Pad7)",
+  "8": "unconnected-(U10-DNC-Pad8)",
+  "9": "/I2C_SDA",
+  "10": "/I2C_SCL",
+  "11": "/DCDC1_3V3",
+  "12": "/GND"
+ },
+ "9d5d27e438674c6d": {
+  "1": "/LX1",
+  "2": "/DCDC1_3V3"
+ },
+ "db3395cc1ab025d4": {
+  "1": "/SPK_DIN",
+  "2": "unconnected-(U7-GAIN_SLOT-Pad2)",
+  "3": "/GND",
+  "4": "/SPK_SD",
+  "5": "unconnected-(U7-NC-Pad5)",
+  "6": "unconnected-(U7-NC-Pad6)",
+  "7": "/VSYS",
+  "8": "/VSYS",
+  "9": "/SPK_P",
+  "10": "/SPK_N",
+  "11": "/GND",
+  "12": "unconnected-(U7-NC-Pad12)",
+  "13": "unconnected-(U7-NC-Pad13)",
+  "14": "/SPK_LRC",
+  "15": "/GND",
+  "16": "/SPK_BCLK",
+  "17": "/GND"
+ },
+ "82e4e036ff8566ce": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "bd984ab0b4fdfcb3": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "00c1788f2b1ef1cc": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "ac08c8e99f734f55": {
+  "1": "/DCDC1_3V3",
+  "2": "/BTN1"
+ },
+ "f612dae88526168b": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "b4c664db27862aaf": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "8c3aa9639467c642": {
+  "1": "/VBUS",
+  "2": "/POGO_VBUS"
+ },
+ "7689e9d980f0a396": {
+  "1": "/CHGLED",
+  "2": "/CHG_A"
+ },
+ "6d37702a48845c11": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "534a06f704f0ba21": {
+  "1": "/GND",
+  "2": "/DCDC1_3V3",
+  "3": "/EN",
+  "4": "/MIC_SCK",
+  "5": "/TP_RST",
+  "6": "/TP_INT",
+  "7": "/I2C_SCL",
+  "8": "/MIC_WS",
+  "9": "/MIC_SD",
+  "10": "/SPK_BCLK",
+  "11": "/SPK_LRC",
+  "12": "/I2C_SDA",
+  "13": "/USB_D-",
+  "14": "/USB_D+",
+  "15": "/TOF_XSHUT",
+  "16": "unconnected-(U1-IO46-Pad16)",
+  "17": "/LCD_D3",
+  "18": "/LCD_CS",
+  "19": "/LCD_D0",
+  "20": "/LCD_SCK",
+  "21": "/LCD_D1",
+  "22": "/LCD_D2",
+  "23": "/LCD_RST",
+  "24": "/LCD_TE",
+  "25": "/BTN1",
+  "26": "unconnected-(U1-IO45-Pad26)",
+  "27": "/BOOT",
+  "28": "unconnected-(U1-IO35-Pad28)",
+  "29": "unconnected-(U1-IO36-Pad29)",
+  "30": "unconnected-(U1-IO37-Pad30)",
+  "31": "/SPK_DIN",
+  "32": "/SPK_SD",
+  "33": "/IMU_INT",
+  "34": "/PMU_IRQ",
+  "35": "/RGB_GPIO42",
+  "36": "unconnected-(U1-RXD0-Pad36)",
+  "37": "unconnected-(U1-TXD0-Pad37)",
+  "38": "/BTN3",
+  "39": "/BTN2",
+  "40": "/GND",
+  "41": "/GND"
+ },
+ "5a858df781e8767c": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "61b56ece36294159": {
+  "1": "/DCDC1_3V3",
+  "2": "/EN"
+ },
+ "52bd7732077c4202": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "bea87ab2e4326925": {
+  "1": "/POGO_VBUS",
+  "2": "/GND",
+  "3": "/USB_D+",
+  "4": "/USB_D-"
+ },
+ "ce4bfa6ec45ea9f1": {
+  "1": "/GND",
+  "2": "/BTN2"
+ },
+ "af0686ea64f0c70d": {
+  "1": "/BTN2",
+  "2": "/GND"
+ },
+ "2e67e77f781eeafd": {
+  "1": "/MIC_WS",
+  "2": "/GND",
+  "3": "/GND",
+  "4": "/MIC_SCK",
+  "5": "/ALDO1_3V3",
+  "6": "/MIC_SD"
+ },
+ "9f2dc5f02d73a22c": {
+  "1": "/DCDC1_3V3",
+  "2": "/BTN3"
+ },
+ "89acd960f1b5830b": {
+  "1": "/POGO_VBUS",
+  "2": "/GND"
+ },
+ "c5c619adcb427f59": {
+  "A1": "/GND",
+  "A4": "/USB_VBUS",
+  "A5": "/CC1",
+  "A6": "/USB_D+",
+  "A7": "/USB_D-",
+  "A8": "unconnected-(J2-A8_SBU-PadA8)",
+  "A9": "/USB_VBUS",
+  "A12": "/GND",
+  "B1": "/GND",
+  "B4": "/USB_VBUS",
+  "B5": "/CC2",
+  "B6": "/USB_D+",
+  "B7": "/USB_D-",
+  "B8": "unconnected-(J2-B8_SBU-PadB8)",
+  "B9": "/USB_VBUS",
+  "B12": "/GND",
+  "SH": "/GND"
+ },
+ "cfc14d924fc094ab": {
+  "1": "/VBUS",
+  "2": "/GND"
+ },
+ "df5d2917ccd64944": {
+  "1": "/VBUS",
+  "2": "/USB_VBUS"
+ },
+ "f983722ef15d5eac": {
+  "1": "/BTN3",
+  "2": "/GND"
+ },
+ "8909ebfc6ba0b0c7": {
+  "1": "/ALDO1_3V3",
+  "2": "/GND"
+ },
+ "884c745cbf9c55aa": {
+  "1": "/VSYS",
+  "2": "/GND"
+ },
+ "f16e24facb4af007": {
+  "1": "/BAT",
+  "2": "/GND",
+  "MP": "/GND"
+ },
+ "4a743b4c5d9ff289": {
+  "1": "/DCDC1_3V3",
+  "2": "/I2C_SDA"
+ },
+ "210e3ea2148cde26": {
+  "1": "/GND",
+  "2": "unconnected-(U4-SDx-Pad2)",
+  "3": "unconnected-(U4-SCx-Pad3)",
+  "4": "/IMU_INT",
+  "5": "/DCDC1_3V3",
+  "6": "/GND",
+  "7": "/GND",
+  "8": "/DCDC1_3V3",
+  "9": "unconnected-(U4-INT2-Pad9)",
+  "10": "/DCDC1_3V3",
+  "11": "/GND",
+  "12": "/DCDC1_3V3",
+  "13": "/I2C_SCL",
+  "14": "/I2C_SDA"
+ },
+ "264c28690881096f": {
+  "1": "unconnected-(D4-DOUT-Pad1)",
+  "2": "/GND",
+  "3": "/RGB_DIN",
+  "4": "/DCDC1_3V3"
+ },
+ "89afafb9e73149b6": {
+  "1": "/USB_D-",
+  "2": "/GND",
+  "3": "/USB_D+",
+  "4": "/USB_D+",
+  "5": "/VBUS",
+  "6": "/USB_D-"
+ },
+ "d7fc4d3465230b4a": {
+  "1": "/SPK_P",
+  "2": "/SPK_N"
+ },
+ "bafeb751a041d459": {
+  "1": "/GND",
+  "2": "/BOOT"
+ },
+ "562df1926049bb63": {
+  "1": "/DCDC1_3V3",
+  "2": "/PMU_IRQ"
+ },
+ "c7f81a6ec7634b82": {
+  "1": "/GND",
+  "2": "/EN"
+ },
+ "30f49877cc58f03c": {
+  "1": "/VRTC",
+  "2": "/GND"
+ },
+ "3c95a6f20cfc3502": {
+  "1": "/DCDC1_3V3",
+  "2": "/GND"
+ },
+ "73789bce4590d17e": {
+  "1": "/BAT",
+  "2": "/GND"
+ },
+ "f4aadb4bfd9ae671": {
+  "1": "/VSYS",
+  "2": "/GND"
+ }
+}

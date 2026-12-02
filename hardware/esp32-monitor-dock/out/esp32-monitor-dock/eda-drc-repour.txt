@@ -1,0 +1,32 @@
+﻿esp32-monitor-dock / PCB1
+嘉立创 EDA 专业版 4.1.60.198f38ab · 2026-12-01
+
+工程与保存
+从本地 .eprj3 建立独立可见会话，打开 PCB1 后用 Shift+B 重铺。
+保存后的工程：build/esp32-monitor-dock_eprj3/esp32-monitor-dock.eprj3
+保存后的 PCB：build/esp32-monitor-dock_eprj3/pcb/PCB1.epcb2
+归档：esp32-monitor-dock-repoured.epro2
+存盘 PCB 与归档有一致的覆盖区域 ID，逐区填充路径非空。归档通过 ZIP 完整性检查。
+反相文字补写清单为空。DRC 使用工程现有的 JLCPCB Capability(Two Layers Board) 配置。
+
+覆铜填充
+层       网络   填充图元数  覆铜 ID
+顶层     /GND           1  0a20a24c4bf149b3
+底层     /GND           2  a4c7913a7c554df6
+
+最终 DRC
+桌面面板显示“DRC检查完成，未发现问题”和“全部 (0)”。
+同一可见会话的 pcb_Drc.check(true, true, true) 明细返回空数组。
+错误 0，警告 0。
+
+Gerber 验证
+本次 EDA 导出：esp32-monitor-dock-repoured-gerber.zip
+该包通过 ZIP 完整性检查。KiCad 对照结果：eda-gerber-compare.json。
+板框包围盒一致，为 (109, -118) 至 (156, -100) mm。
+顶、底铜层均有区域填充，G36 区域数分别为 1 和 2，与参考相同。各边包围盒相差约 0.14 mm。
+PTH 刀具及数量统计一致（20 个坐标孔、4 槽）。NPTH 刀具及数量统计一致（4 孔）。
+顶、底丝印的包围盒存在差异。此项是图元统计，丝印差异的具体对象尚待图形比对。
+底层锡膏有四个 KiCad 闪绘坐标在 EDA 导出中缺失，对应 J1 的四个 SH 焊盘。
+在 Gerber 的 mm 坐标中，X 为 145.680 或 154.320，Y 为 -102.600 或 -106.780。
+原始 .kicad_pcb 的 SHA-256 前后一致。
+76753EC164E84FAF42B3D66C6A24B0F2C4A603344D4DB2121728D38C0719FF29

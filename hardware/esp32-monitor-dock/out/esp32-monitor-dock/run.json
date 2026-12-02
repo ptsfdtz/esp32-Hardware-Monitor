@@ -1,0 +1,18 @@
+{
+  "board": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\esp32-monitor-dock.kicad_pcb",
+  "name": "esp32-monitor-dock",
+  "work_dir": "C:\\Users\\user\\Documents\\workspace\\projects\\esp32-Hardware-Monitor\\hardware\\esp32-monitor-dock\\out\\esp32-monitor-dock",
+  "finished": true,
+  "note": "按 --stop-after convert 完成",
+  "steps": [
+    {
+      "step": "convert",
+      "title": "① 生成 .eprj3",
+      "ok": true,
+      "status": "done",
+      "drc_passed": null,
+      "publishable": null,
+      "uuid": null
+    }
+  ]
+}

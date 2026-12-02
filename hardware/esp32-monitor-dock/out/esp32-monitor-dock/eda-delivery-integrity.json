@@ -1,0 +1,39 @@
+[
+  {
+    "name": "esp32-monitor-dock-fixed.epro2",
+    "sha256": "e64cb9560b5c351e00f2027445927491cc2bac0283bda56cd6da48f62e9abbe7",
+    "bytes": 232541,
+    "entries": 3,
+    "pcb_records": {
+      "DOCHEAD": 1,
+      "META": 1,
+      "PRIMITIVE": 52,
+      "RULE_TEMPLATE": 1,
+      "RULE": 17,
+      "SILK_OPTS": 2,
+      "D3_ATTRIBUTE": 1,
+      "PREFERENCE": 1,
+      "PANELIZE": 1,
+      "RULE_SELECTOR": 10,
+      "LAYER": 60,
+      "LAYER_PHYS": 9,
+      "NET": 10,
+      "COMPONENT": 11,
+      "ATTR": 22,
+      "PAD_NET": 42,
+      "STRING": 15,
+      "LINE": 69,
+      "VIA": 16,
+      "POUR": 2,
+      "POLY": 1,
+      "FILL": 56,
+      "POURED": 2
+    }
+  },
+  {
+    "name": "esp32-monitor-dock-fixed-gerber.zip",
+    "sha256": "69f3ee76a88f60fe7b9b9fe4fb254d8e9ed98bd925c408f71379de0e24a577a7",
+    "bytes": 239208,
+    "entries": 15
+  }
+]

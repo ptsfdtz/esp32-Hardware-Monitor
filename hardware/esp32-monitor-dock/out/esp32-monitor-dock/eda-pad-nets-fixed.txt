@@ -1,0 +1,11 @@
+源板：hardware/esp32-monitor-dock/esp32-monitor-dock.kicad_pcb
+生成：hardware\esp32-monitor-dock\out\esp32-monitor-dock\build\esp32-monitor-dock_eprj3\pcb\PCB1.epcb2
+器件 11 个 / 封装焊盘 43 枚 / PAD_NET 42 条
+
+**生成侧缺少的焊盘**（0）
+
+**网络分布不一致（同号焊盘按多重集合比较）**（0）
+
+**生成侧多出的焊盘组**（0）
+
+结论：逐枚焊盘网络与 KiCad 一致

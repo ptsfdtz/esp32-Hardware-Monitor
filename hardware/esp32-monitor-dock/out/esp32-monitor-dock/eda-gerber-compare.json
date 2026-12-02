@@ -1,0 +1,242 @@
+{
+ "source_copper": 2,
+ "shift_threshold_mm": 0.5,
+ "layers": {
+  "F_Cu": {
+   "status": "compared",
+   "shift_mm": [
+    -0.14,
+    -0.14,
+    0.14,
+    0.14
+   ],
+   "eda": {
+    "flash": 28,
+    "region": 1,
+    "line": 397,
+    "size": 13110
+   },
+   "kicad": {
+    "flash": 24,
+    "region": 1,
+    "line": 560,
+    "size": 16899
+   }
+  },
+  "B_Cu": {
+   "status": "compared",
+   "shift_mm": [
+    -0.14,
+    -0.14,
+    0.14,
+    0.14
+   ],
+   "eda": {
+    "flash": 62,
+    "region": 2,
+    "line": 784,
+    "size": 27526
+   },
+   "kicad": {
+    "flash": 58,
+    "region": 2,
+    "line": 1223,
+    "size": 40260
+   }
+  },
+  "In1_Cu": {
+   "status": "not_applicable",
+   "note": "源板只有 2 层"
+  },
+  "In2_Cu": {
+   "status": "not_applicable",
+   "note": "源板只有 2 层"
+  },
+  "F_Silkscreen": {
+   "status": "differs",
+   "shift_mm": [
+    -1.36,
+    0.4,
+    -16.86,
+    0.0
+   ],
+   "eda": {
+    "flash": 0,
+    "region": 38,
+    "line": 4235,
+    "size": 116661
+   },
+   "kicad": {
+    "flash": 12,
+    "region": 0,
+    "line": 322,
+    "size": 18079
+   }
+  },
+  "B_Silkscreen": {
+   "status": "differs",
+   "shift_mm": [
+    19.51,
+    1.06,
+    0.0,
+    -0.68
+   ],
+   "eda": {
+    "flash": 0,
+    "region": 17,
+    "line": 1891,
+    "size": 52938
+   },
+   "kicad": {
+    "flash": 46,
+    "region": 1,
+    "line": 182,
+    "size": 13083
+   }
+  },
+  "F_Mask": {
+   "status": "compared",
+   "shift_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "eda": {
+    "flash": 12,
+    "region": 0,
+    "line": 0,
+    "size": 1091
+   },
+   "kicad": {
+    "flash": 12,
+    "region": 0,
+    "line": 0,
+    "size": 1080
+   }
+  },
+  "B_Mask": {
+   "status": "compared",
+   "shift_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "eda": {
+    "flash": 46,
+    "region": 0,
+    "line": 0,
+    "size": 2714
+   },
+   "kicad": {
+    "flash": 46,
+    "region": 0,
+    "line": 0,
+    "size": 3502
+   }
+  },
+  "F_Paste": {
+   "status": "not_applicable",
+   "note": "参考层为空且 EDA 无该层"
+  },
+  "B_Paste": {
+   "status": "differs",
+   "shift_mm": [
+    0.0,
+    0.0,
+    0.0,
+    -4.76
+   ],
+   "eda": {
+    "flash": 34,
+    "region": 0,
+    "line": 0,
+    "size": 2242
+   },
+   "kicad": {
+    "flash": 38,
+    "region": 0,
+    "line": 0,
+    "size": 3130
+   }
+  },
+  "Edge_Cuts": {
+   "status": "compared",
+   "shift_mm": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "eda": {
+    "flash": 0,
+    "region": 0,
+    "line": 4,
+    "size": 786
+   },
+   "kicad": {
+    "flash": 0,
+    "region": 0,
+    "line": 4,
+    "size": 743
+   }
+  },
+  "PTH": {
+   "status": "compared",
+   "eda": {
+    "tools": [
+     "0.30000",
+     "0.40000",
+     "0.60000",
+     "0.85000"
+    ],
+    "holes": 20,
+    "slots": 4
+   },
+   "kicad": {
+    "tools": [
+     "0.300",
+     "0.400",
+     "0.600",
+     "0.850"
+    ],
+    "holes": 20,
+    "slots": 4
+   }
+  },
+  "NPTH": {
+   "status": "compared",
+   "eda": {
+    "tools": [
+     "0.65000",
+     "2.30000"
+    ],
+    "holes": 4,
+    "slots": 0
+   },
+   "kicad": {
+    "tools": [
+     "0.650",
+     "2.300"
+    ],
+    "holes": 4,
+    "slots": 0
+   }
+  }
+ },
+ "summary": {
+  "not_applicable": [
+   "In1_Cu",
+   "In2_Cu",
+   "F_Paste"
+  ],
+  "missing_evidence": [],
+  "parse_error": [],
+  "differs": [
+   "F_Silkscreen",
+   "B_Silkscreen",
+   "B_Paste"
+  ]
+ }
+}

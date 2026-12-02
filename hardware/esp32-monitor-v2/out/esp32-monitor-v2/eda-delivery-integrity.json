@@ -1,0 +1,51 @@
+[
+  {
+    "name": "esp32-monitor-v2-fixed.epro2",
+    "sha256": "c800fbe61f79335ae9d6afd290ac6f50f6a26ec0941e59221f7e407a69838366",
+    "bytes": 1175311,
+    "entries": 3,
+    "pcb_records": {
+      "DOCHEAD": 1,
+      "META": 1,
+      "PRIMITIVE": 52,
+      "RULE_TEMPLATE": 1,
+      "RULE": 16,
+      "SILK_OPTS": 2,
+      "D3_ATTRIBUTE": 1,
+      "PREFERENCE": 1,
+      "PANELIZE": 1,
+      "RULE_SELECTOR": 1,
+      "LAYER": 60,
+      "LAYER_PHYS": 13,
+      "NET": 113,
+      "COMPONENT": 85,
+      "ATTR": 170,
+      "PAD_NET": 384,
+      "STRING": 77,
+      "LINE": 1473,
+      "VIA": 302,
+      "POLY": 10,
+      "REGION": 6,
+      "POUR": 7,
+      "FILL": 293
+    }
+  },
+  {
+    "name": "esp32-monitor-v2-fixed-gerber.zip",
+    "sha256": "118f06007ad02c8950453e0e7b3de281925640a328fff5015e90fd5b5de2683a",
+    "bytes": 1097610,
+    "entries": 18
+  },
+  {
+    "name": "esp32-monitor-v2-online-saved.epro2",
+    "sha256": "3cdd7b595bcb4bf0d14dc76e9a5a7f48b592edc652adafadf2cbe588f768ae38",
+    "bytes": 1288286,
+    "linkedNativePours": 0
+  },
+  {
+    "name": "esp32-monitor-v2-online-saved-gerber.zip",
+    "sha256": "1d58841b19a33d37b312be71e1db3ecf6de351b424e17ad68f76c3cb8cd970fc",
+    "bytes": 959462,
+    "linkedNativePours": 0
+  }
+]

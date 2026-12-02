@@ -1,0 +1,61 @@
+{
+ "c5c619adcb427f59": {
+  "1": "/USB_D-",
+  "2": "/USB_D+",
+  "3": "/GND",
+  "4": "/VBUS"
+ },
+ "a926d1ce04a02387": {},
+ "599bbb83b802cf07": {},
+ "ac08c8e99f734f55": {
+  "1": "/VBUS",
+  "2": "/LED_A"
+ },
+ "4a743b4c5d9ff289": {
+  "1": "/CC1",
+  "2": "/GND"
+ },
+ "23c65892de3517a6": {
+  "A1": "/GND",
+  "A4": "/VBUS",
+  "A5": "/CC1",
+  "A6": "/USB_D+",
+  "A7": "/USB_D-",
+  "A8": "unconnected-(J1-A8_SBU-PadA8)",
+  "A9": "/VBUS",
+  "A12": "/GND",
+  "B1": "/GND",
+  "B4": "/VBUS",
+  "B5": "/CC2",
+  "B6": "/USB_D+",
+  "B7": "/USB_D-",
+  "B8": "unconnected-(J1-B8_SBU-PadB8)",
+  "B9": "/VBUS",
+  "B12": "/GND",
+  "SH": "/GND"
+ },
+ "8c3aa9639467c642": {
+  "1": "/GND",
+  "2": "/LED_A"
+ },
+ "bd984ab0b4fdfcb3": {
+  "1": "/VBUS",
+  "2": "/GND"
+ },
+ "3cffbaab19f7f110": {
+  "1": "/VBUS",
+  "2": "/GND"
+ },
+ "89afafb9e73149b6": {
+  "1": "/USB_D-",
+  "2": "/GND",
+  "3": "/USB_D+",
+  "4": "/USB_D+",
+  "5": "/VBUS",
+  "6": "/USB_D-"
+ },
+ "a3692a94a0fe760b": {
+  "1": "/CC2",
+  "2": "/GND"
+ }
+}
