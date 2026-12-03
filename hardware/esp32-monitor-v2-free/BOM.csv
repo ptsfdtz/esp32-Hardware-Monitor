@@ -1,0 +1,46 @@
+﻿位号,器件型号 / 标称值,封装,数量,关键参数
+U1,ESP32-S3-WROOM-1-N16R8,Monitor:ESP32-S3-WROOM-1-PTH030,1,16 MB flash; 8 MB octal PSRAM
+U2,AXP2101,Package_DFN_QFN:VQFN-40-1EP_5x5mm_P0.4mm_EP3.5x3.5mm,1,Switch charger variant; I2C 0x34; DCDC1 3.3 V at POR
+J1,OK-F302-31115,Monitor:OCN_OK-F302-31115,1,"OCN; H0216F002AMT003A V2 main FPC; 31 contacts, 0.30 mm, bottom contact; OK-F401-06125 is the panel-side 6P touch socket."
+U3,TXS0104EPWR,Package_SO:TSSOP-14_4.4x5mm_P0.65mm,1,VCCA 1.8 V; VCCB 3.3 V; OE follows VCCA
+U4,QMI8658A,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,1,I2C 0x6B; CS high; SA0 low; INT1 to IO40
+U5,SHT40-AD1B-R2,Monitor:Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x_NoCentralPad-Island,1,I2C 0x44; B.Cu; rear vent above isolated tongue
+U6,ICS-43434,Monitor:ICS-43434_Port0.9mm,1,I2S0; left channel; bottom port; 0.9 mm NPTH
+U7,MAX98357AETE+,Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,1,I2S1; floating GAIN = 9 dB; BTL output
+J2,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,GCT; USB 2.0 Type-C receptacle; 16 contacts
+D1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,1,STMicroelectronics; dual-line USB ESD; 3.5 pF max
+J3,SM02B-SRSS-TB,Connector_JST:JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal,1,JST SH 1 mm; 1 = cell positive; 2 = cell negative
+J4,Speaker solder pads,Monitor:Speaker_WirePads_2P,1,PCB 焊盘，无独立贴片物料。1 = OUT+，2 = OUT−，两端均为功放输出。
+SW1,B3U-3000P,Monitor:SW_SPST_B3U-3000P_Edge,1,Omron; momentary side-actuated NO; BTN1
+SW2,B3U-3000P,Monitor:SW_SPST_B3U-3000P_Edge,1,Omron; momentary side-actuated NO; BTN2
+SW3,B3U-3000P,Monitor:SW_SPST_B3U-3000P_Edge,1,Omron; momentary side-actuated NO; BTN3
+SW4,B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,1,Omron; top-actuated momentary NO; EN
+SW5,B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,1,Omron; top-actuated momentary NO; PWRON
+R1 R2 R8,4.7k,Resistor_SMD:R_0603_1608Metric,3,0603; 1%; 100 mW
+R3 R4 R5 R6 R7 R9 R12 R15,10k,Resistor_SMD:R_0603_1608Metric,8,0603; 1%; 100 mW
+R10 R11,5.1k,Resistor_SMD:R_0603_1608Metric,2,0603; 1%; 100 mW
+C1 C6 C7 C31,10uF,Capacitor_SMD:C_0805_2012Metric,4,10 µF，10 V，X5R，±10%，Murata GRM21BR61A106KE19K
+C22,10uF,Capacitor_SMD:C_0805_2012Metric,1,10 µF，10 V，X5R，±10%，Murata GRM219R61A106KE44D，最大高度 0.95 mm。
+C2 C3 C4 C20 C23 C24 C25 C26 C27 C28 C29 C30 C32 C33 C34 C37 C38,100nF,Capacitor_SMD:C_0603_1608Metric,17,MLCC; 10 V; X7R; check effective C at bias
+C5 C10 C11 C12 C13 C14 C16 C21,1uF,Capacitor_SMD:C_0603_1608Metric,8,MLCC; 10 V; X7R; check effective C at bias
+C8 C9 C19,22uF,Capacitor_SMD:C_0805_2012Metric,3,22 µF，10 V，X5R，±20%，Murata GRM21BR61A226ME44L
+C15 C39,4.7uF,Capacitor_SMD:C_0603_1608Metric,2,MLCC; 10 V; X5R; check effective C at bias
+C17 C18,2.2uF,Capacitor_SMD:C_0603_1608Metric,2,MLCC; 10 V; X5R; check effective C at bias
+L1 L2,DFE252012PD-1R0M=P2,Inductor_SMD:L_1008_2520Metric,2,1 µH ±20%，磁屏蔽，DCR ≤42 mΩ，30% 感量下降电流 3.8 A，温升额定电流 3.2 A
+SW6,B3U-1000P,Button_Switch_SMD:SW_SPST_B3U-1000P,1,Omron; top-actuated momentary NO; BOOT
+J5,SAMZO PR5L2820-NP-C-F,Monitor:MagPogo_4P_P2.54_DIP,1,"1 POGO_VBUS / 2 GND / 3 USB_D+ / 4 USB_D-；每次只接一台 USB 主机。21.20 × 6.86 × 2.80 mm；PTH 钻孔/焊盘 Ø0.85/1.30 mm，间距 2.54 mm；NP 无定位柱；金属脚 Ø0.70 × 2.00 mm。焊接 J5 后必须齐板剪平 F.Cu 侧引脚，并贴绝缘高温胶带（Kapton/麦拉片）隔离屏幕 FPC。"
+D2 D5,B5819W,Diode_SMD:D_SOD-123,2,"1 A, 40 V Schottky, SOD-123; cathode band to common VBUS."
+R16,1k,Resistor_SMD:R_0603_1608Metric,1,"0603; 1%; 100 mW Pogo input discharge, 5 mA at 5 V."
+D3,LTST-C190KFKT,LED_SMD:LED_0603_1608Metric,1,"Amber 0603, low-current charge indicator; AXP2101 hardware CHGLED sink."
+R13,2.2k,Resistor_SMD:R_0603_1608Metric,1,0603; 1%; 100 mW
+D4,WS2812B-2020-V6,LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm,1,"Worldsemi V6, qualified for nominal 3.3 V; 12 mA/channel."
+R14,330,Resistor_SMD:R_0603_1608Metric,1,0603; 1%; 100 mW
+U8,"PCF8563BS/4,118",Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.65x2.38mm,1,"NXP HVSON10 SOT650-1, 0x51, VSYS powered; isolated exposed paddle. CLKOUT open drain."
+Y1,FC-135 32.768 kHz,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,1,"Epson FC-135, 32.768 kHz, CL 12.5 pF, ESR <= 70 kohm."
+C35,15pF,Capacitor_SMD:C_0603_1608Metric,1,"C0G/NP0, 1%, 50 V. First-build trim for CL=12.5 pF; includes RTC internal OSCO capacitance."
+C36,12pF,Capacitor_SMD:C_0603_1608Metric,1,"C0G/NP0, 1%, 50 V. First-build trim for CL=12.5 pF; includes RTC internal OSCO capacitance."
+TP1,RTC CLKOUT,TestPoint:TestPoint_Pad_D1.0mm,1,Bare PCB test point; no SMT part. Use an external pull-up to VSYS when measuring CLKOUT.
+U9,VEML6030,Monitor:Vishay_VEML6030,1,"Rear-cover visible-light window; top sensing, 2 x 2 x 0.87 mm; ADDR low = 0x10."
+U10,VL53L0CXV0DH/1,OptoDevice:ST_VL53L0X,1,"ST VL53L0X, 0x29 (7-bit), rear-cover TX/RX paths, 940 nm; use AVDD-level I/O (2V8 mode)."
+LCD1（外接）,H0216F002AMT003A V2,屏总成 / J1,1,2.16 英寸，480 × 480，CO5300 + CST9220。31 芯主排线。OK-F401-06125 为屏侧 6 芯触摸接口。
+SPK1（外接）,1511 腔体扬声器,导线接 J4,1,4 Ω，额定功率 ≥3 W，按外壳确认腔体尺寸。

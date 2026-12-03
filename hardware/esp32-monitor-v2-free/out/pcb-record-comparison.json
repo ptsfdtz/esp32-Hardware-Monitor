@@ -1,0 +1,25 @@
+{
+  "source_pcb_sha256": "4cce1481e90e25e00f223e49b4b38682cec87060c2d8dc6070987c3148f63329",
+  "board_stream_matches_between_project_formats": true,
+  "components_matching_reference_footprint_side_and_xy": 85,
+  "physical_pad_net_bindings_matching_reference_pin_and_net": 384,
+  "tracks_matching_endpoints_width_layer_and_net": 996,
+  "vias_matching_position_hole_copper_diameter_and_net": 169,
+  "stackup_thickness_mm": {
+    "F.SilkS": 0.0,
+    "F.Paste": 0.0,
+    "F.Mask": 0.01,
+    "F.Cu": 0.035,
+    "dielectric 1": 0.2104,
+    "In1.Cu": 0.0152,
+    "dielectric 2": 1.065,
+    "In2.Cu": 0.0152,
+    "dielectric 3": 0.2104,
+    "B.Cu": 0.035,
+    "B.Mask": 0.01,
+    "B.Paste": 0.0,
+    "B.SilkS": 0.0
+  },
+  "stackup_nominal_total_mm": 1.6062,
+  "components_matching_rotation": 85
+}

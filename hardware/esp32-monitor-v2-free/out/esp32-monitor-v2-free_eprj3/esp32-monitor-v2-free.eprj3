@@ -1,0 +1,53 @@
+{
+  "archive": false,
+  "block_symbol_attrs_groups": {},
+  "boards": [],
+  "branch_uuid": "",
+  "cbb_project": 0,
+  "config": {
+    "defaultSheet": "",
+    "settings": {}
+  },
+  "content": "",
+  "created_at": "2026-01-01 00:00:00",
+  "creator_uuid": "66fae78b774d7022",
+  "default_sheet": "",
+  "format": "folder",
+  "g_ticket": 1,
+  "modifier_uuid": "66fae78b774d7022",
+  "name": "esp32-monitor-v2-free",
+  "owner_uuid": "66fae78b774d7022",
+  "pcb_count": 1,
+  "profile": {
+    "blockSymbols": {},
+    "boards": {
+      "66fae78b774d7022": {
+        "title": "Board1",
+        "uuid": "66fae78b774d7022",
+        "zIndex": 1
+      }
+    },
+    "owner": {
+      "uuid": "66fae78b774d7022"
+    },
+    "panels": {},
+    "pcbs": {
+      "b7f16870f7db93c4": {
+        "board": "66fae78b774d7022",
+        "parent_uuid": "",
+        "source": "",
+        "title": "PCB1",
+        "updateTime": 1796223588778,
+        "uuid": "b7f16870f7db93c4",
+        "version": "1796223588778"
+      }
+    },
+    "schematics": {},
+    "sheets": {},
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "thumb": "",
+  "ticket": 1,
+  "updated_at": "2026-01-01 00:00:00"
+}

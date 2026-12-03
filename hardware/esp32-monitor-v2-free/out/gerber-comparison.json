@@ -1,0 +1,408 @@
+{
+  "method": "Gerbonara RS-274X and Excellon parsing, Shapely polarity-aware union/difference, in common absolute mm coordinates; near-boundary differences removed by 10 \u00b5m buffer. Arc discretization up to 0.05 \u00b5m.",
+  "tolerance_mm": 0.01,
+  "inputs_sha256": {
+    "esp32-monitor-v2-free-gerber.zip": "3b9b93529d9aa3c320ac7235d0ae0465d9315567038c8db391faae7ca8ae9f67",
+    "JLCEDA/esp32-monitor-v2-free-eda-export.zip": "d6743ce4b2a4933cdc158ed2d420261ca4d096ef1dc80b2db5c012d2315cf7a2"
+  },
+  "layers": {
+    "F.Cu": {
+      "KiCad_file": "esp32-monitor-v2-free-F_Cu.gtl",
+      "JLCEDA_file": "Gerber_TopLayer.GTL",
+      "KiCad_objects": 638,
+      "JLCEDA_objects": 641,
+      "KiCad": {
+        "area_mm2": 1101.66390988,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -100.631808
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 1101.66375316,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -100.63181
+        ]
+      },
+      "KiCad_only_mm2": 0.00059394,
+      "JLCEDA_only_mm2": 0.00043715,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 2.36e-06
+    },
+    "In1.Cu": {
+      "KiCad_file": "esp32-monitor-v2-free-In1_Cu.g1",
+      "JLCEDA_file": "Gerber_InnerLayer1.G1",
+      "KiCad_objects": 190,
+      "JLCEDA_objects": 193,
+      "KiCad": {
+        "area_mm2": 1537.88042386,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -100.624804
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 1537.88101622,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -100.6248
+        ]
+      },
+      "KiCad_only_mm2": 0.0001011,
+      "JLCEDA_only_mm2": 0.00068037,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 2.36e-06
+    },
+    "In2.Cu": {
+      "KiCad_file": "esp32-monitor-v2-free-In2_Cu.g2",
+      "JLCEDA_file": "Gerber_InnerLayer2.G2",
+      "KiCad_objects": 421,
+      "JLCEDA_objects": 424,
+      "KiCad": {
+        "area_mm2": 1239.57006943,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -103.275
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 1239.57019063,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -103.275
+        ]
+      },
+      "KiCad_only_mm2": 0.00047423,
+      "JLCEDA_only_mm2": 0.00058335,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 2.36e-06
+    },
+    "B.Cu": {
+      "KiCad_file": "esp32-monitor-v2-free-B_Cu.gbl",
+      "JLCEDA_file": "Gerber_BottomLayer.GBL",
+      "KiCad_objects": 935,
+      "JLCEDA_objects": 938,
+      "KiCad": {
+        "area_mm2": 1094.07025646,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -102.4
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 1094.07011803,
+        "bounds_mm": [
+          100.2505,
+          -144.7495,
+          143.7495,
+          -102.4
+        ]
+      },
+      "KiCad_only_mm2": 0.00054279,
+      "JLCEDA_only_mm2": 0.00040437,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 2.36e-06
+    },
+    "F.Mask": {
+      "KiCad_file": "esp32-monitor-v2-free-F_Mask.gts",
+      "JLCEDA_file": "Gerber_TopSolderMaskLayer.GTS",
+      "KiCad_objects": 100,
+      "JLCEDA_objects": 100,
+      "KiCad": {
+        "area_mm2": 60.58725551,
+        "bounds_mm": [
+          106.25,
+          -141.8,
+          143.225,
+          -107.545
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 60.58650769,
+        "bounds_mm": [
+          106.25,
+          -141.8,
+          143.225,
+          -107.545
+        ]
+      },
+      "KiCad_only_mm2": 0.00075216,
+      "JLCEDA_only_mm2": 3.97e-06,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 0.0
+    },
+    "B.Mask": {
+      "KiCad_file": "esp32-monitor-v2-free-B_Mask.gbs",
+      "JLCEDA_file": "Gerber_BottomSolderMaskLayer.GBS",
+      "KiCad_objects": 298,
+      "JLCEDA_objects": 298,
+      "KiCad": {
+        "area_mm2": 248.58016307,
+        "bounds_mm": [
+          101.1,
+          -143.375,
+          143.225,
+          -103.825
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 248.59632989,
+        "bounds_mm": [
+          101.1,
+          -143.375,
+          143.225,
+          -103.825
+        ]
+      },
+      "KiCad_only_mm2": 0.00075867,
+      "JLCEDA_only_mm2": 0.01692527,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 0.0
+    },
+    "F.SilkS": {
+      "KiCad_file": "esp32-monitor-v2-free-F_Silkscreen.gto",
+      "JLCEDA_file": "Gerber_TopSilkscreenLayer.GTO",
+      "KiCad_objects": 523,
+      "JLCEDA_objects": 647,
+      "KiCad": {
+        "area_mm2": 15.408722,
+        "bounds_mm": [
+          104.080475,
+          -118.307337,
+          142.732619,
+          -106.029137
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 15.19788938,
+        "bounds_mm": [
+          104.08048,
+          -118.30734,
+          142.73262,
+          -106.02914
+        ]
+      },
+      "KiCad_only_mm2": 0.2114452,
+      "JLCEDA_only_mm2": 0.00061241,
+      "KiCad_only_outside_10um_mm2": 0.17879838,
+      "JLCEDA_only_outside_10um_mm2": 0.0,
+      "KiCad_only_inside_profile_outside_10um_mm2": 0.17879791,
+      "JLCEDA_only_inside_profile_outside_10um_mm2": 0
+    },
+    "B.SilkS": {
+      "KiCad_file": "esp32-monitor-v2-free-B_Silkscreen.gbo",
+      "JLCEDA_file": "Gerber_BottomSilkscreenLayer.GBO",
+      "KiCad_objects": 1619,
+      "JLCEDA_objects": 1953,
+      "KiCad": {
+        "area_mm2": 62.64773388,
+        "bounds_mm": [
+          100.49,
+          -144.64,
+          146.596987,
+          -100.94
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 61.93229065,
+        "bounds_mm": [
+          100.49,
+          -144.64,
+          146.67301,
+          -100.94
+        ]
+      },
+      "KiCad_only_mm2": 1.15503071,
+      "JLCEDA_only_mm2": 0.43958721,
+      "KiCad_only_outside_10um_mm2": 0.9951432,
+      "JLCEDA_only_outside_10um_mm2": 0.38652148,
+      "KiCad_only_inside_profile_outside_10um_mm2": 0.6086188,
+      "JLCEDA_only_inside_profile_outside_10um_mm2": 0
+    },
+    "Edge.Cuts": {
+      "KiCad_file": "esp32-monitor-v2-free-Edge_Cuts.gm1",
+      "JLCEDA_file": "Gerber_BoardOutlineLayer.GKO",
+      "KiCad_objects": 20,
+      "JLCEDA_objects": 720,
+      "KiCad": {
+        "area_mm2": 9.64879937,
+        "bounds_mm": [
+          99.975,
+          -145.025,
+          144.025,
+          -99.975
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 49.01559911,
+        "bounds_mm": [
+          99.873,
+          -145.127,
+          144.127,
+          -99.873
+        ]
+      },
+      "KiCad_only_mm2": 0.0,
+      "JLCEDA_only_mm2": 39.36679974,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 35.5072832,
+      "centerline_max_distance_um": 0.20352,
+      "KiCad_centerline_bounds_mm": [
+        100.0,
+        -145.0,
+        144.0,
+        -100.0
+      ],
+      "JLCEDA_centerline_bounds_mm": [
+        100.0,
+        -145.0,
+        144.0,
+        -100.0
+      ],
+      "KiCad_closed_rings": 2,
+      "JLCEDA_closed_rings": 2,
+      "KiCad_stroke_width_mm": 0.05,
+      "JLCEDA_stroke_width_mm": 0.254,
+      "manufacturing_comparison_basis": "Routing is defined by the two closed profile centerlines."
+    },
+    "F.Paste": {
+      "KiCad_file": "KiCad 10.0.8 PCB export/esp32-monitor-v2-free-F_Paste.gtp",
+      "JLCEDA_file": "Gerber_TopPasteMaskLayer.GTP",
+      "KiCad_objects": 91,
+      "JLCEDA_objects": 91,
+      "KiCad": {
+        "area_mm2": 44.80257246,
+        "bounds_mm": [
+          106.775,
+          -116.005,
+          143.225,
+          -107.545
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 44.80211046,
+        "bounds_mm": [
+          106.775,
+          -116.005,
+          143.225,
+          -107.545
+        ]
+      },
+      "KiCad_only_mm2": 0.00046224,
+      "JLCEDA_only_mm2": 6.9e-07,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 0.0
+    },
+    "B.Paste": {
+      "KiCad_file": "KiCad 10.0.8 PCB export/esp32-monitor-v2-free-B_Paste.gbp",
+      "JLCEDA_file": "Gerber_BottomPasteMaskLayer.GBP",
+      "KiCad_objects": 294,
+      "JLCEDA_objects": 294,
+      "KiCad": {
+        "area_mm2": 220.77825386,
+        "bounds_mm": [
+          101.1,
+          -143.375,
+          143.225,
+          -103.825
+        ]
+      },
+      "JLCEDA": {
+        "area_mm2": 220.77673387,
+        "bounds_mm": [
+          101.1,
+          -143.375,
+          143.225,
+          -103.825
+        ]
+      },
+      "KiCad_only_mm2": 0.0017424,
+      "JLCEDA_only_mm2": 0.00022256,
+      "KiCad_only_outside_10um_mm2": 0.0,
+      "JLCEDA_only_outside_10um_mm2": 0.0
+    }
+  },
+  "drill_files": {
+    "KiCad": {
+      "esp32-monitor-v2-free-NPTH.drl": 3,
+      "esp32-monitor-v2-free-PTH.drl": 189
+    },
+    "JLCEDA": {
+      "Drill_PTH_Through.DRL": 189,
+      "Drill_NPTH_Through.DRL": 3,
+      "Drill_PTH_Through_Via.DRL": 169
+    }
+  },
+  "JLCEDA_repeated_PTH_via_hits_excluded_from_comparison": 169,
+  "drill": {
+    "PTH": {
+      "KiCad": {
+        "slot": 4,
+        "hole": 185
+      },
+      "JLCEDA": {
+        "slot": 4,
+        "hole": 185
+      },
+      "matched": 189,
+      "max_position_um": 0.0,
+      "max_diameter_um": 0.0,
+      "KiCad_unmatched": [],
+      "JLCEDA_unmatched": []
+    },
+    "NPTH": {
+      "KiCad": {
+        "hole": 3
+      },
+      "JLCEDA": {
+        "hole": 3
+      },
+      "matched": 3,
+      "max_position_um": 0.0,
+      "max_diameter_um": 0.0,
+      "KiCad_unmatched": [],
+      "JLCEDA_unmatched": []
+    }
+  },
+  "parser_warnings": [
+    "Drill_NPTH_Through.DRL:13 \"G90\": G90 header statement found after end of header",
+    "Drill_PTH_Through.DRL:15 \"G90\": G90 header statement found after end of header",
+    "Drill_PTH_Through_Via.DRL:11 \"G90\": G90 header statement found after end of header",
+    "esp32-monitor-v2-free-NPTH.drl:14 \"G90\": G90 header statement found after end of header",
+    "esp32-monitor-v2-free-PTH.drl:18 \"G90\": G90 header statement found after end of header"
+  ],
+  "order_package": {
+    "file": "esp32-monitor-v2-free-order.zip",
+    "same_bytes_as_KiCad_release": true,
+    "sha256": "3b9b93529d9aa3c320ac7235d0ae0465d9315567038c8db391faae7ca8ae9f67",
+    "entries": [
+      "esp32-monitor-v2-free-B_Cu.gbl",
+      "esp32-monitor-v2-free-B_Mask.gbs",
+      "esp32-monitor-v2-free-B_Silkscreen.gbo",
+      "esp32-monitor-v2-free-Edge_Cuts.gm1",
+      "esp32-monitor-v2-free-F_Cu.gtl",
+      "esp32-monitor-v2-free-F_Mask.gts",
+      "esp32-monitor-v2-free-F_Silkscreen.gto",
+      "esp32-monitor-v2-free-In1_Cu.g1",
+      "esp32-monitor-v2-free-In2_Cu.g2",
+      "esp32-monitor-v2-free-NPTH.drl",
+      "esp32-monitor-v2-free-PTH.drl"
+    ],
+    "reason": "Preserves the KiCad reference silk and one PTH drilling file; the JLCEDA raw export is retained as comparison evidence."
+  }
+}
