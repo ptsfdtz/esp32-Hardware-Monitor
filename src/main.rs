@@ -4,6 +4,7 @@
 compile_error!("ESP32HardwareMonitor only supports Windows.");
 
 mod agent;
+mod ai;
 mod config;
 mod install;
 mod logging;

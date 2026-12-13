@@ -8,6 +8,7 @@ const BAUD_RATE: u32 = 115_200;
 pub struct SerialManager {
     port: Option<Box<dyn SerialPort>>,
     port_name: Option<String>,
+    usb_serial: Option<String>,
 }
 
 impl SerialManager {
@@ -15,7 +16,16 @@ impl SerialManager {
         Self {
             port: None,
             port_name: None,
+            usb_serial: None,
         }
+    }
+
+    pub fn is_paired(&self, serial: &str) -> bool {
+        self.port.is_some()
+            && self
+                .usb_serial
+                .as_deref()
+                .is_some_and(|s| s.eq_ignore_ascii_case(serial))
     }
 
     pub fn send(&mut self, line: &str) -> Result<(), String> {
@@ -55,6 +65,12 @@ impl SerialManager {
                     let _ = port.write_data_terminal_ready(false);
                     let _ = port.write_request_to_send(false);
                     log_line(&format!("connected serial port {}", describe_port(&info)));
+                    self.usb_serial = match &info.port_type {
+                        SerialPortType::UsbPort(usb) if usb.vid == 0x303a => {
+                            usb.serial_number.clone()
+                        }
+                        _ => None,
+                    };
                     self.port_name = Some(info.port_name);
                     self.port = Some(port);
                     return Ok(());

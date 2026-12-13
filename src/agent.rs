@@ -1,3 +1,4 @@
+use crate::ai::AiFeed;
 use crate::logging::log_line;
 use crate::metrics::MetricsCollector;
 use crate::paths::app_dir;
@@ -7,7 +8,7 @@ use crate::temperature::{serial_temperature, TemperatureProbe};
 use crate::win_util::SingleInstance;
 use std::fs;
 use std::thread;
-use std::time::Duration;
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 const SAMPLE_INTERVAL: Duration = Duration::from_secs(1);
 
@@ -25,6 +26,7 @@ pub fn run_agent() -> Result<(), String> {
 
     let mut collector = MetricsCollector::new();
     let mut serial = SerialManager::new();
+    let ai = AiFeed::start();
     let mut temperature_probe = TemperatureProbe::new();
 
     loop {
@@ -36,13 +38,25 @@ pub fn run_agent() -> Result<(), String> {
         let temperatures = temperature_probe.latest();
         let cpu_temp = serial_temperature(temperatures.cpu);
         let gpu_temp = serial_temperature(temperatures.gpu);
+        let utc = SystemTime::now()
+            .duration_since(UNIX_EPOCH)
+            .unwrap_or_default()
+            .as_secs();
         let line = format!(
-            "CPU={};GPU={};RAM={};CPU_TEMP={};GPU_TEMP={}\n",
-            metrics.cpu, metrics.gpu, metrics.ram, cpu_temp, gpu_temp
+            "CPU={};GPU={};RAM={};CPU_TEMP={};GPU_TEMP={};UTC={}\n",
+            metrics.cpu, metrics.gpu, metrics.ram, cpu_temp, gpu_temp, utc
         );
 
         if let Err(err) = serial.send(&line) {
             log_line(&format!("serial send failed: {err}"));
+        } else if let Some(feed) = &ai {
+            if serial.is_paired(&feed.device) {
+                if let Some(frame) = feed.frame() {
+                    if let Err(err) = serial.send(&frame) {
+                        log_line(&format!("AI frame failed: {err}"));
+                    }
+                }
+            }
         }
 
         thread::sleep(SAMPLE_INTERVAL);
