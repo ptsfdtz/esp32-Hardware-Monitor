@@ -8,9 +8,7 @@ Metric metrics[3] = {
     {"GPU", 0, 0, 100},
     {"RAM", 0, 0, 100}};
 
-TemperatureMetric temperatures[2] = {
-    {"CPU", UNKNOWN_TEMPERATURE},
-    {"GPU", UNKNOWN_TEMPERATURE}};
+TemperatureMetric temperatures[2];
 
 void updateAnimation(float dt)
 {

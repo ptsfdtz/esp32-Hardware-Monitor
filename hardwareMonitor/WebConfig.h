@@ -5,4 +5,5 @@
 bool beginWebConfig();
 void handleWebConfig();
 DisplayMode getDisplayMode();
+int getBrightness();
 
