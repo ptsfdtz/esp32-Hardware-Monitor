@@ -70,6 +70,7 @@ pub struct TemperatureProbe {
     exe_path: PathBuf,
     libre_dir: PathBuf,
     last_sample: Option<SystemTime>,
+    last_elevated: Option<u64>,
     latest: TemperatureReading,
 }
 
@@ -98,6 +99,7 @@ impl TemperatureProbe {
             exe_path,
             libre_dir,
             last_sample: None,
+            last_elevated: None,
             latest: TemperatureReading::default(),
         }
     }
@@ -108,15 +110,14 @@ impl TemperatureProbe {
 
     pub fn sample(&mut self) -> Option<String> {
         let now = SystemTime::now();
-        if let Some(last_sample) = self.last_sample {
-            if now.duration_since(last_sample).unwrap_or(Duration::ZERO) < TEMPERATURE_INTERVAL {
+        // The elevated probe already runs independently. Check its small result
+        // file every USB tick so a recovered sensor is sent immediately.
+        if let Some((timestamp, reading)) = read_elevated_temperature() {
+            if self.last_elevated == Some(timestamp) {
                 return None;
             }
-        }
-
-        self.last_sample = Some(now);
-
-        if let Some(reading) = read_elevated_temperature() {
+            self.last_elevated = Some(timestamp);
+            self.last_sample = Some(now);
             self.latest = reading;
             return Some(format!(
                 "elevated CPU_TEMP={};GPU_TEMP={}",
@@ -124,6 +125,16 @@ impl TemperatureProbe {
                 serial_temperature(reading.gpu)
             ));
         }
+
+        // Only launching a new local probe needs the ten-second throttle.
+        if let Some(last_sample) = self.last_sample {
+            if now.duration_since(last_sample).unwrap_or(Duration::ZERO) < TEMPERATURE_INTERVAL {
+                return None;
+            }
+        }
+
+        self.last_sample = Some(now);
+        self.last_elevated = None;
 
         if !self.exe_path.exists() {
             self.latest = TemperatureReading::default();
@@ -278,7 +289,7 @@ fn parse_temperature_field(line: &str, key: &str) -> Option<u8> {
     None
 }
 
-fn read_elevated_temperature() -> Option<TemperatureReading> {
+fn read_elevated_temperature() -> Option<(u64, TemperatureReading)> {
     let path = elevated_temperature_output_path().ok()?;
     let metadata = fs::metadata(&path).ok()?;
     let modified = metadata.modified().ok()?;
@@ -302,7 +313,7 @@ fn read_elevated_temperature() -> Option<TemperatureReading> {
         return None;
     }
 
-    Some(parse_temperature_reading(&line))
+    Some((timestamp, parse_temperature_reading(&line)))
 }
 
 fn parse_timestamp(line: &str) -> Option<u64> {
