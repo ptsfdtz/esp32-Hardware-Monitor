@@ -14,8 +14,6 @@
 
 static constexpr const char *CONFIG_NAMESPACE = "monitor";
 static constexpr const char *AP_SSID = "ESP32-Monitor";
-static constexpr const char *DEFAULT_WIFI_SSID = "LanaoTech";
-static constexpr const char *DEFAULT_WIFI_PASSWORD = "lanao2025";
 static constexpr unsigned long WIFI_CONNECT_TIMEOUT = 15000;
 
 static WebServer server(80);
@@ -91,17 +89,12 @@ int getBrightness()
 
 static bool connectWiFi()
 {
-  String ssid = DEFAULT_WIFI_SSID;
-  String password = DEFAULT_WIFI_PASSWORD;
+  if (!preferencesReady) return false;
+  const String ssid = preferences.getString("ssid", "");
+  if (ssid.isEmpty()) return false;
+  const String password = preferences.getString("pass", "");
 
-  if (preferencesReady)
-  {
-    ssid = preferences.getString("ssid", DEFAULT_WIFI_SSID);
-    password = preferences.getString("pass", DEFAULT_WIFI_PASSWORD);
-  }
-
-  Serial.print("connecting wifi ssid=");
-  Serial.println(ssid);
+  Serial.println("connecting wifi");
   WiFi.begin(ssid.c_str(), password.c_str());
 
   unsigned long start = millis();

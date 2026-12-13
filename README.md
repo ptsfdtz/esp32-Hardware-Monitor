@@ -4,6 +4,31 @@ Windows 采集程序通过 USB 串口向 ESP32-C3 发送硬件指标。三块 12
 
 [三屏 AI 监控与设备配对](AI-MONITOR.md)介绍了可选的数据采集、亮度计划、断流待机和测试方法。
 
+## 下载安装
+
+在 [GitHub Releases](https://github.com/ptsfdtz/esp32-Hardware-Monitor/releases/latest) 下载同一版本的两个压缩包。每个包都附有单独的 `.sha256` 校验文件，可用 PowerShell 的 `Get-FileHash` 核对。
+
+- **Windows x64 上位机**　解压 `windows-x64.zip` 结尾的包，双击 `ESP32HardwareMonitor.exe`。硬件监控默认启用。需要 AI 额度时，按 [配对说明](AI-MONITOR.md) 使用包内的脚本。
+- **ESP32-C3 固件**　解压 `esp32c3.zip` 结尾的包，按下方说明选用升级文件或空板镜像。升级时先退出占用设备串口的上位机和串口工具，完成后再启动上位机。
+
+### 从发布包烧录
+
+适用于 4 MB Flash、Arduino ESP32 默认分区的 ESP32-C3。以下命令使用 esptool 4.11，在固件包解压目录执行。按实际串口替换 `COM4`。请先备份需要保留的数据。
+
+**升级已有设备**　确认当前启动分区是 `app0`（`0x10000`），SPIFFS 位于 `0x290000`。同时更新应用和管理网页，保留 NVS 中的 Wi-Fi 设置。分区不符或不确定时请勿直接套用这些地址。
+
+```powershell
+py -3 -m esptool --chip esp32c3 --port COM4 write_flash 0x10000 firmware.bin 0x290000 spiffs.bin
+```
+
+**仅供空板首次烧录**　`factory.bin` 包含引导程序、分区表、启动信息、应用和网页。**它会覆盖原有分区和 Wi-Fi 设置。** 只需执行这一条烧录命令。
+
+```powershell
+py -3 -m esptool --chip esp32c3 --port COM4 write_flash 0x0 factory.bin
+```
+
+首次启动没有 Wi-Fi 配置时，连接设备的开放热点 `ESP32-Monitor`，访问 [192.168.4.1](http://192.168.4.1/) 设置网络。请在可信环境中完成配网。
+
 ## 串口协议
 
 硬件帧每秒一行，波特率为 115200。UTC 为 Unix 时间戳，温度缺失时对应字段为 `NA`。
@@ -26,6 +51,8 @@ ESP32 固件位于 `hardwareMonitor/hardwareMonitor.ino`。
 
 三块 OLED 的 I2C 地址都使用 `0x3C`。
 
+## 从源码构建固件
+
 命令行编译固件：
 
 ```powershell
@@ -38,14 +65,14 @@ ESP32 固件位于 `hardwareMonitor/hardwareMonitor.ino`。
 .\scripts\flash-firmware.ps1 -Port COM4
 ```
 
-脚本默认使用和当前 Arduino IDE 相同的 ESP32-C3 参数：
+脚本默认使用以下 ESP32-C3 参数，保留已保存的网络配置。
 
 ```text
 UploadSpeed=115200
 CDCOnBoot=cdc
 FlashFreq=40
 FlashMode=dio
-EraseFlash=all
+EraseFlash=none
 ```
 
 网页配置页位于：
@@ -60,7 +87,7 @@ hardwareMonitor\data\index.html
 .\scripts\upload-data.ps1 -Port COM4
 ```
 
-如果改了网页文件，只需要重新执行 `upload-data.ps1`，不需要重新编译固件。
+同一固件版本内只改网页时，可单独执行 `upload-data.ps1`。跨版本升级请同步更新固件和网页。
 
 ## Web 配置
 

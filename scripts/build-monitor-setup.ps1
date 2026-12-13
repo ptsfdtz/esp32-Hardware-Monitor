@@ -23,7 +23,7 @@ if ($LASTEXITCODE -ne 0) {
 
 Push-Location $Root
 try {
-  cargo build --release
+  cargo build --release --locked
   if ($LASTEXITCODE -ne 0) {
     exit $LASTEXITCODE
   }
@@ -43,22 +43,17 @@ try {
     $true
   )
   try {
-    $entry = $archive.CreateEntry(
-      "ESP32HardwareMonitor.exe",
-      [System.IO.Compression.CompressionLevel]::Optimal
-    )
-    $entryStream = $entry.Open()
-    try {
-      $exeStream = [System.IO.File]::OpenRead($OutExe)
-      try {
-        $exeStream.CopyTo($entryStream)
-      }
-      finally {
-        $exeStream.Dispose()
-      }
+    $files = [ordered]@{
+      "ESP32HardwareMonitor.exe" = $OutExe
+      "README.md" = Join-Path $Root "README.md"
+      "AI-MONITOR.md" = Join-Path $Root "AI-MONITOR.md"
+      "scripts/enable-ai.ps1" = Join-Path $PSScriptRoot "enable-ai.ps1"
+      "scripts/ai_monitor.py" = Join-Path $PSScriptRoot "ai_monitor.py"
     }
-    finally {
-      $entryStream.Dispose()
+    foreach ($file in $files.GetEnumerator()) {
+      [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile(
+        $archive, $file.Value, $file.Key, [System.IO.Compression.CompressionLevel]::Optimal
+      ) | Out-Null
     }
   }
   finally {
