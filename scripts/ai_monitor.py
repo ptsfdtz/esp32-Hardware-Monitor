@@ -6,6 +6,7 @@ import json
 import math
 import os
 from pathlib import Path
+import re
 import sqlite3
 import subprocess
 import sys
@@ -29,27 +30,39 @@ def epoch(text):
 def window(usage, reset):
     if type(usage) not in (float, int) or not 0 <= usage <= 100:
         return None
-    if not isinstance(reset, (float, int)) or not math.isfinite(reset):
+    if type(reset) not in (float, int):
+        return None
+    try:
+        if not math.isfinite(reset):
+            return None
+    except OverflowError:  # JSON integers need not fit in a float.
         return None
     return (int(usage + 0.5), reset)
 
 
 def snapshot(state, limits, now):
     def used(minutes):
-        item = limits.get(str(minutes))
+        row = limits.get(str(minutes)) if isinstance(limits, dict) else None
+        if not isinstance(row, (list, tuple)) or len(row) != 2:
+            return -1
+        item = window(*row)
         return item[0] if item and item[1] > now else -1
     return (state, used(300), used(10080))
 
 
 def codex_limits(bucket):
-    if not bucket or bucket.get("limit_id") not in (None, "codex"):
+    if not isinstance(bucket, dict) or bucket.get("limit_id") not in (None, "codex"):
         return {}
     result = {}
     for name in ("primary", "secondary"):
-        row = bucket.get(name) or {}
+        row = bucket.get(name)
+        if not isinstance(row, dict):
+            continue
         key = row.get("window_minutes")
         if key in (300, 10080):
-            result[str(key)] = window(row.get("used_percent"), row.get("resets_at"))
+            item = window(row.get("used_percent"), row.get("resets_at"))
+            if item:
+                result[str(int(key))] = item
     return result
 
 
@@ -135,17 +148,29 @@ class Codex:
 def gemini_limits(data):
     limits = {}
     for g in data["command"]["data"]["groups"]:
-        if "gemini" not in g["name"].lower():
+        if not isinstance(g, dict) or not isinstance(g.get("name"), str):
+            continue
+        if "gemini" not in g["name"].lower() or not isinstance(g.get("buckets"), list):
             continue
         for b in g["buckets"]:
-            name = b.get("window", "").lower().replace("-", "_")
+            if not isinstance(b, dict):
+                continue
+            label = b.get("window")
+            name = label.lower().replace("-", "_") if isinstance(label, str) else ""
             mins = {"weekly": "10080", "five_hour": "300", "five_hours": "300",
                     "5h": "300", "5_hour": "300"}.get(name)
-            if not mins and "5 hour" in b.get("name", "").lower().replace("-", " "):
+            title = b.get("name")
+            if not mins and isinstance(title, str) and re.search(r"\b5[- ]hours?\b", title, re.I):
                 mins = "300"
             fraction = b.get("remaining_fraction")
-            if mins and type(fraction) in (float, int) and 0 <= fraction <= 1 and b.get("reset_time"):
-                limits[mins] = window((1 - fraction) * 100, epoch(b["reset_time"]))
+            reset = b.get("reset_time")
+            if not mins or type(fraction) not in (float, int) or not 0 <= fraction <= 1:
+                continue
+            if isinstance(reset, str):
+                try:
+                    limits[mins] = window((1 - fraction) * 100, epoch(reset))
+                except (ValueError, OverflowError, OSError):
+                    continue
     return limits
 
 

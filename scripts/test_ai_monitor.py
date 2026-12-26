@@ -19,6 +19,22 @@ class AiTests(unittest.TestCase):
         self.now = time.time()
         self.future = self.now + 600
 
+    def test_snapshot_ignores_only_the_invalid_window(self):
+        for row in ([7], [7, self.future, 0], ["unknown", self.future], [101, self.future],
+                    [True, self.future], [7, "later"], [7, float("inf")], [7, 10**400], {"used": 7}):
+            with self.subTest(row=row):
+                limits = {"300": row, "10080": [19, self.future]}
+                self.assertEqual(ai.snapshot(ai.RUN, limits, self.now), (ai.RUN, -1, 19))
+        self.assertEqual(ai.snapshot(ai.RUN, [], self.now), (ai.RUN, -1, -1))
+
+    def test_codex_bad_quota_does_not_replace_valid_measurements(self):
+        weekly = {"window_minutes": 10080, "used_percent": 19, "resets_at": self.future}
+        for primary in ("invalid", dict(weekly, window_minutes=300, used_percent=-1)):
+            with self.subTest(primary=primary):
+                self.assertEqual(ai.codex_limits({"primary": primary, "secondary": weekly}),
+                                 {"10080": (19, self.future)})
+                self.assertEqual(ai.codex_limits({"primary": primary}), {})
+
     def test_codex_incremental_and_expired(self):
         root = self.folder / dt.date.today().strftime("%Y/%m/%d")
         root.mkdir(parents=True)
@@ -45,6 +61,22 @@ class AiTests(unittest.TestCase):
         self.assertEqual(ai.snapshot(ai.IDLE, ai.gemini_limits(data), self.now), (ai.IDLE, -1, 28))
         b["remaining_fraction"] = 1
         self.assertEqual(ai.snapshot(ai.IDLE, ai.gemini_limits(data), self.now)[2], 0)
+
+    def test_gemini_invalid_bucket_does_not_hide_weekly(self):
+        reset = dt.datetime.fromtimestamp(self.future, dt.timezone.utc).isoformat()
+        weekly = {"window": "weekly", "remaining_fraction": 0.8, "reset_time": reset}
+        buckets = [dict(weekly, window="5h", reset_time="bad-date"), None, weekly]
+        data = {"command": {"data": {"groups": [
+            {"name": "Gemini", "buckets": buckets}, {"name": "Gemini"}, None]}}}
+        self.assertEqual(ai.snapshot(ai.IDLE, ai.gemini_limits(data), self.now), (ai.IDLE, -1, 20))
+
+    def test_gemini_five_hour_name_is_a_whole_duration(self):
+        reset = dt.datetime.fromtimestamp(self.future, dt.timezone.utc).isoformat()
+        bucket = {"name": "15-hour limit", "remaining_fraction": 0.7, "reset_time": reset}
+        data = {"command": {"data": {"groups": [{"name": "Gemini", "buckets": [bucket]}]}}}
+        self.assertEqual(ai.gemini_limits(data), {})
+        bucket["name"] = "5-hour limit"
+        self.assertEqual(ai.snapshot(ai.IDLE, ai.gemini_limits(data), self.now), (ai.IDLE, 30, -1))
 
     def test_antigravity_busy_is_bounded(self):
         db = self.folder / "ag.db"
